@@ -5,8 +5,6 @@ name: daily
 # then commit the refreshed site back to the `blog` branch.
 
 on:
-  schedule:
-    - cron: "17 4 * * *" # 04:17 UTC daily
   workflow_dispatch: {}
 
 permissions:
