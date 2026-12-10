@@ -1,0 +1,10 @@
++++
+title = "2025-03-11"
+path = "/day/2025-03-11/"
+template = "day_full.html"
+
+[extra]
+day = "2025-03-11"
+newer_day = "2026-07-23"
+older_day = "2025-03-06"
++++
