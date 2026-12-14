@@ -7,9 +7,9 @@
 # channel = "durov"
 
 # Site identity.
-title = "Vitaly Zdanevich — Telegram channel mirror"
+title = "آرشیو فیلترهای بورسی Bours1300"
 # Optional tagline shown on the home page and in link previews. Unset = none.
-# description = "A mirror of a public Telegram channel."
+# description = "آرشیو متنی پست‌ها و فیلترهای بورسی کانال Bours1300"
 
 # Where the generated site goes (CI overrides on the command line).
 # site = "site"
@@ -104,10 +104,10 @@ title = "Vitaly Zdanevich — Telegram channel mirror"
 # --- Tuning -----------------------------------------------------------------
 
 # Politeness delay between page fetches, milliseconds.
-page_delay_ms = 600
+page_delay_ms = 700
 
 # Concurrent media downloads.
-concurrency = 4
+concurrency = 1
 
 # Merge consecutive same-author messages posted within this many seconds into a
 # single post (handles bursts of forwarded messages). 1 = essentially "same
@@ -116,7 +116,7 @@ group_window_secs = 1
 
 # Download media (photos, videos, audio, documents, stickers). Set false for a
 # fast text-only run.
-download_media = true
+download_media = false
 
 # Limit how many pages (~20 messages each) to fetch. Leave unset for the full
 # history; set e.g. 3 for quick local tests.
