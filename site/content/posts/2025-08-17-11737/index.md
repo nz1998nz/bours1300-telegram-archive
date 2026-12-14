@@ -7,6 +7,7 @@ description = "یادمون باشه الان در اوضاع بد بازار ا
 days = ["2025-08-17"]
 
 [extra]
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-11737'><h2 id='comments-heading-11737'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-1674304263-149869'><div class='comment-meta'><span class='comment-author'>j_902</span> · <a href='https://t.me/Bours1300/11737?comment=149869'><time datetime='2025-08-18T05:45:37+00:00'>2025-08-18 05:45 +00:00</time></a></div><div class='comment-body'>مشکل فعلی بازار ما قوانین ی که موجب <b>عدم نقدشوندگی</b> می شود<br><b>صف</b> ( چیزی که سود خیلی ها در تشکیل اون هست )<br><br>چه میشد اگر :<br>- بازه ی معاملات بدون محدودیت <br>- قیمت پایانی به شدت فرموله و محدود<br><br>اینطوری بازار  اصل نقدشوندگی خودش رو حفظ میکرد و به خاطر معاملات هیجانی ( خرید و فروش ) قیمت پایانی یک سهم به سقف یا کف نمی چسبید<br>اینطوری تنها اطلاعات ارزشمند بازار گزارشات و صورت های مالی شرکت ها بودند و نقاشی های تکنیکالیست ها<br><br>تا وقتی بازار ما چیزی به نام <b>صف</b> داشته باشه ، برای بعضی پول ساز و برای دیگران پول سوز خواهد بود<br>.</div></li></ol><p><a href='https://t.me/Bours1300/11737?comment=0'>Reply on Telegram</a></p></section>"
 id = 11737
 day = "2025-08-17"
 tg_url = "https://t.me/Bours1300/11737"
