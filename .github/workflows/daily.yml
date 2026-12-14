@@ -76,7 +76,7 @@ jobs:
         run: |
           cargo build --release --locked
 
-      - name: Fetch text posts and generate archive
+            - name: Fetch text posts and generate archive
         run: |
           set -euo pipefail
 
@@ -89,7 +89,7 @@ jobs:
             --base-url "$BASE" \
             --no-media
 
-                  - name: Build website
+      - name: Build website
         run: |
           set -euo pipefail
           zola --root site build \
