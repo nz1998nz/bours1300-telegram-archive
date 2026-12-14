@@ -89,7 +89,7 @@ jobs:
             --base-url "$BASE" \
             --no-media
 
-            - name: Build website
+                  - name: Build website
         run: |
           set -euo pipefail
           zola --root site build \
