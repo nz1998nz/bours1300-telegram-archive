@@ -22,7 +22,7 @@ title = "آرشیو فیلترهای بورسی Bours1300"
 # theme = "after-dark"
 
 # base_url is normally provided at build time (GitHub Pages injects it).
-# base_url = "https://example.com"
+base_url = "https://nz1998nz.github.io/bours1300-telegram-archive/"
 
 # Repository link shown on the About page. CI sets this to your deployment repo;
 # defaults to the tg2zola project repo.
