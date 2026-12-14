@@ -7,6 +7,7 @@ description = "سلام صبح بخیر"
 days = ["2025-05-26"]
 
 [extra]
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-11467'><h2 id='comments-heading-11467'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-1674304263-148871'><div class='comment-meta'><span class='comment-author'>Ehsan :/</span> · <a href='https://t.me/Bours1300/11467?comment=148871'><time datetime='2025-05-26T04:41:11+00:00'>2025-05-26 04:41 +00:00</time></a></div><div class='comment-body'>سلام صبح شما هم بخیر تشکر از زحماتتون</div></li></ol><p><a href='https://t.me/Bours1300/11467?comment=0'>Reply on Telegram</a></p></section>"
 id = 11467
 day = "2025-05-26"
 tg_url = "https://t.me/Bours1300/11467"

@@ -2,6 +2,87 @@
   "version": 1,
   "channel": "Bours1300",
   "posts": {
+    "11465": [
+      {
+        "peer_id": 1674304263,
+        "root_id": 148857,
+        "post_id": 11465,
+        "comments": [
+          {
+            "id": 148862,
+            "author": "Zoheir",
+            "date": "2025-05-25T11:59:40+00:00",
+            "body_html": "سلام شرایط عضویت",
+            "reply_to": null,
+            "has_media": false,
+            "by_channel": false
+          },
+          {
+            "id": 148863,
+            "author": "Arman",
+            "date": "2025-05-25T13:03:16+00:00",
+            "body_html": "عضویت در شعبه",
+            "reply_to": 148862,
+            "has_media": false,
+            "by_channel": false
+          },
+          {
+            "id": 148864,
+            "author": "Arman",
+            "date": "2025-05-25T13:04:30+00:00",
+            "body_html": "<a href='https://register.etebartaban.ir/?MK=RM398'>https://register.etebartaban.ir?MK=RM398</a><br><br>لینک ثبت نام در شعبه",
+            "reply_to": 148862,
+            "has_media": false,
+            "by_channel": false
+          }
+        ]
+      }
+    ],
+    "11466": [
+      {
+        "peer_id": 1674304263,
+        "root_id": 148866,
+        "post_id": 11466,
+        "comments": [
+          {
+            "id": 148867,
+            "author": "Zoheir",
+            "date": "2025-05-25T20:08:28+00:00",
+            "body_html": "سلام شرایط گروه خصوصی",
+            "reply_to": null,
+            "has_media": false,
+            "by_channel": false
+          },
+          {
+            "id": 148868,
+            "author": "Arman",
+            "date": "2025-05-25T20:10:00+00:00",
+            "body_html": "<a href='https://register.etebartaban.ir/?MK=RM398'>https://register.etebartaban.ir?MK=RM398</a><br><br>با لینک شعبه تکمیل ثبت نام کن و نام و نام خانوادگی و ملی را پیوی ارسال کن",
+            "reply_to": 148867,
+            "has_media": false,
+            "by_channel": false
+          }
+        ]
+      }
+    ],
+    "11467": [
+      {
+        "peer_id": 1674304263,
+        "root_id": 148870,
+        "post_id": 11467,
+        "comments": [
+          {
+            "id": 148871,
+            "author": "Ehsan :/",
+            "date": "2025-05-26T04:41:11+00:00",
+            "body_html": "سلام صبح شما هم بخیر تشکر از زحماتتون",
+            "reply_to": null,
+            "has_media": false,
+            "by_channel": false
+          }
+        ]
+      }
+    ],
     "11626": [
       {
         "peer_id": 1674304263,
@@ -219,6 +300,6 @@
       }
     ]
   },
-  "next_post_id": 11563,
+  "next_post_id": 11461,
   "newest_post_id": 12091
 }
