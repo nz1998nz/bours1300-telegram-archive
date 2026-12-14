@@ -1,4 +1,3 @@
-
 name: Bours1300 Text Archive
 
 on:
@@ -85,19 +84,12 @@ jobs:
             --site site \
             --init-site \
             --base-url "https://nz1998nz.github.io/bours1300-telegram-archive/" \
-            --no-media 
-        
-
-          ./target/release/tg2zola \
-            --config tg2zola.toml \
-            --site site \
-            --init-site \
-            --base-url "$BASE" \
             --no-media
 
       - name: Build website
         run: |
           set -euo pipefail
+
           zola --root site build \
             --base-url "https://nz1998nz.github.io/bours1300-telegram-archive/"
 
