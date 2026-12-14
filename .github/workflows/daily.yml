@@ -80,6 +80,15 @@ jobs:
         run: |
           set -euo pipefail
 
+          ./target/release/tg2zola \
+            --config tg2zola.toml \
+            --site site \
+            --init-site \
+            --base-url "https://nz1998nz.github.io/bours1300-telegram-archive/" \
+            --no-media 
+        run: |
+          set -euo pipefail
+
           BASE="${{ steps.configure-pages.outputs.base_url }}"
 
           ./target/release/tg2zola \
