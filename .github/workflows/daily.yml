@@ -1,614 +1,110 @@
-name: daily
 
-# Once a day: restore the previous site from the `blog` branch (which doubles as
-# the media cache), scrape + regenerate, build with Zola, publish to GitHub Pages,
-# then commit the refreshed site back to the `blog` branch.
+name: Bours1300 Text Archive
 
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+  schedule:
+    - cron: "0 13 * * *"
 
 permissions:
-  contents: write # push the archive to the `blog` branch
+  contents: write
   pages: write
   id-token: write
 
 concurrency:
-  group: pages
+  group: bours1300-pages
   cancel-in-progress: false
 
 env:
   ZOLA_VERSION: v0.22.1
 
-  # Silence the noisy "punycode module is deprecated" (DEP0040) warning that
-  # Node-based actions' transitive deps emit — it's not from our code and not
-  # actionable here.
-  NODE_OPTIONS: --no-deprecation
-
-  # Which channel to sync. Set a repository *variable* named CHANNEL to override
-  # the `channel` in tg2zola.toml without editing the file.
-  CHANNEL: ${{ vars.CHANNEL }}
-
-  # Optional external theme (https or ssh git URL). Set a repository *variable*
-  # named THEME_REPO to override the built-in black theme. Empty = built-in.
-  THEME_REPO: ${{ vars.THEME_REPO }}
-
-  # Repository link shown on the About page → this deployment repo.
-  REPO_URL: ${{ github.server_url }}/${{ github.repository }}
-
-  # Optional custom HTML for the About page. Set a repository *variable* named
-  # ABOUT to replace the default channel/repo text.
-  ABOUT: ${{ vars.ABOUT }}
-
-  # Optional blog title (defaults to the channel name).
-  TITLE: ${{ vars.TITLE }}
-
-  # Set the repository variable TAGS_FOOTER to "true" to show the per-post tag
-  # footer (tags are clickable in the body regardless).
-  TAGS_FOOTER: ${{ vars.TAGS_FOOTER }}
-
-  # Extra pages (Markdown, each starting with a `# Title` heading).
-  PAGES: ${{ vars.PAGES }}
-
-  # Full posts per page on the home feed (default 20).
-  POSTS_PER_PAGE: ${{ vars.POSTS_PER_PAGE }}
-
-  # Background colors (any CSS color). Defaults: dark #000000, light #ffffff.
-  BACKGROUND_DARK_COLOR: ${{ vars.BACKGROUND_DARK_COLOR }}
-  BACKGROUND_LIGHT_COLOR: ${{ vars.BACKGROUND_LIGHT_COLOR }}
-
-  # Extra CSS appended to the built-in stylesheet.
-  CSS: ${{ vars.CSS }}
-
-  # Body font. FONT is a local/system font stack (e.g. "Georgia, serif").
-  # GOOGLE_FONT names a Google Fonts family to load (e.g. "Inter") — an external
-  # request. If both are set, the Google font wins.
-  FONT: ${{ vars.FONT }}
-  GOOGLE_FONT: ${{ vars.GOOGLE_FONT }}
-
-  # Optional web analytics — set the ID as a repository *variable* to inject the
-  # tag. GOOGLE_ANALYTICS: a "G-…" measurement ID. YANDEX_METRICA: a counter number.
-  GOOGLE_ANALYTICS: ${{ vars.GOOGLE_ANALYTICS }}
-  YANDEX_METRICA: ${{ vars.YANDEX_METRICA }}
-
-  # Set to "false" to disable post Next/Prev nav, the "View on Telegram" link,
-  # or the RSS feed (all on by default).
-  NEXT_PREV: ${{ vars.NEXT_PREV }}
-  TELEGRAM_LINK: ${{ vars.TELEGRAM_LINK }}
-  RSS: ${{ vars.RSS }}
-
-  # Audio podcast feed (/podcast.xml) from #audio-tagged posts that have audio,
-  # and a video podcast feed (/video-podcast.xml) from posts with video files —
-  # both on by default. Set the respective variable to "false" to disable.
-  PODCAST: ${{ vars.PODCAST }}
-  VIDEO_PODCAST: ${{ vars.VIDEO_PODCAST }}
-
-  # Mastodon handle (@user@instance) → fediverse:creator byline on shared-link
-  # previews + a rel="me" profile-verification link. Leave empty to omit.
-  FEDIVERSE_CREATOR: ${{ vars.FEDIVERSE_CREATOR }}
-
-  # Max post-title length (chars) before truncation (default 200); a truncated
-  # title keeps its full first sentence in the body.
-  TITLE_MAX_LEN: ${{ vars.TITLE_MAX_LEN }}
-
-  # Header search box. SEARCH_ENGINE: google (default, JS-free form) / duckduckgo
-  # / yandex / bing / none. SEARCH_URL: a custom prefix the query is appended to
-  # (overrides the engine; uses a tiny inline Enter handler).
-  SEARCH_ENGINE: ${{ vars.SEARCH_ENGINE }}
-  SEARCH_URL: ${{ vars.SEARCH_URL }}
-
-  # Footer content (plain text, Markdown or HTML). Empty = no footer.
-  FOOTER: ${{ vars.FOOTER }}
-
-  # Static host for the About-page size limit: github / gitlab / none. Empty =
-  # auto-detect from the Pages URL (github.io / gitlab.io).
-  PAGES_HOST: ${{ vars.PAGES_HOST }}
-
-  # strftime format for displayed dates (default "%Y %B %d" → 2025 October 28;
-  # use "%Y" for year only).
-  DATE_FORMAT: ${{ vars.DATE_FORMAT }}
-
-  # UI language for the site chrome (Newer/Older/Tags/About/…): one of
-  # en/be/uk/ru/de/fr/zh/ja/pl/es/ko/ka (default en). Post content is unchanged.
-  LANGUAGE: ${{ vars.LANGUAGE }}
-
-  # By default each post is shown by a clickable #id on its date/views line. Set
-  # DERIVE_TITLES=true to derive a title from the first sentence instead; with
-  # STRIP_TITLE=true that sentence is also dropped from the body.
-  DERIVE_TITLES: ${{ vars.DERIVE_TITLES }}
-  STRIP_TITLE: ${{ vars.STRIP_TITLE }}
-
-  # Set to "true" to underline links (default: no underline).
-  LINK_UNDERLINE: ${{ vars.LINK_UNDERLINE }}
-
-  # A horizontal rule extends from each full-post date to the viewport's left
-  # edge by default. Set to "false" to disable it.
-  POST_HEADER_LINE: ${{ vars.POST_HEADER_LINE }}
-
-  # Set to "true" for a CSS-only click-to-load YouTube facade (default: direct
-  # iframe). Both use youtube.com so plays count toward the viewer's history.
-  YOUTUBE_FACADE: ${{ vars.YOUTUBE_FACADE }}
-
-  # Set to "true" to show multi-image posts as a swipeable carousel (opt-in; the
-  # swipe is CSS, arrows/dots need JavaScript).
-  CAROUSEL: ${{ vars.CAROUSEL }}
-
-  # Set to "true" to ship a small script that reports page height to a host page
-  # so the site auto-resizes when embedded in a cross-origin iframe (opt-in).
-  EMBED: ${{ vars.EMBED }}
-
-  # Set to "true" to hide the header nav links (tags/calendar/about/custom),
-  # leaving only the search box (opt-in).
-  HIDE_NAV: ${{ vars.HIDE_NAV }}
-
-  # Set to "true" to keep (download + show) attached media — video and audio —
-  # even when the post links YouTube / Apple Podcasts (default: the embed
-  # replaces the attached media, to save hosting space).
-  KEEP_MEDIA: ${{ vars.KEEP_MEDIA }}
-
-  # Set to "false" to skip resolving genius.com links (which otherwise fetch the
-  # page for its YouTube video + lyrics widget). On by default.
-  GENIUS: ${{ vars.GENIUS }}
-
-  # Optional Genius API Client Access Token (a *secret*, not a variable). When
-  # set, genius.com links resolve via the API instead of scraping (which
-  # Cloudflare blocks on CI IPs). Create one at https://genius.com/api-clients.
-  GENIUS_TOKEN: ${{ secrets.GENIUS_TOKEN }}
-
-  # Set to "true" to replace a Spotify link with the Spotify player (opt-in;
-  # ~30s preview for non-Premium listeners).
-  SPOTIFY: ${{ vars.SPOTIFY }}
-
-  # Set to "true" to embed a live Instagram post in place of an attached video
-  # (opt-in, off by default; the widget needs JavaScript).
-  INSTAGRAM: ${{ vars.INSTAGRAM }}
-
-  # Set to "false" to stop replacing Pinterest pin links with the embedded pin.
-  PINTEREST: ${{ vars.PINTEREST }}
-
-  # Set to "true" to keep the sole attached image beside a confirmed-live
-  # Pinterest widget (default: the widget replaces the duplicate local image).
-  PINTEREST_KEEP_IMAGE: ${{ vars.PINTEREST_KEEP_IMAGE }}
-
-  # Set to "false" to stop replacing Bandcamp album/track links with the player
-  # (default: fetch the page and embed the Bandcamp player).
-  BANDCAMP: ${{ vars.BANDCAMP }}
-
-  # Set to "true" to embed VK music playlist links as the VK playlist widget.
-  # Off by default: VK music playback needs a logged-in VK session and is blocked
-  # in some regions (e.g. Ukraine); a fallback "Open on VK" link always shows.
-  VK: ${{ vars.VK }}
-
-  # A "Related" list (posts sharing the most tags) is appended to each post by
-  # default; set this repository *variable* to "false" to disable.
-  RELATED: ${{ vars.RELATED }}
-
-  # Identical media reposted across posts is merged into one shared /media/ file
-  # by default (smaller published site); set to "false" to keep per-post copies.
-  DEDUP: ${{ vars.DEDUP }}
-
-  # Set to "true" to check every outbound link and log the dead ones (404/410)
-  # in this job's output — a diagnostic; it doesn't change the site.
-  DEAD_LINKS: ${{ vars.DEAD_LINKS }}
-
-  # Set to "true" to add a Pinterest "Save" hover button to the site's own images
-  # so visitors can pin them (opt-in; needs JavaScript).
-  PINTEREST_SAVE: ${{ vars.PINTEREST_SAVE }}
-
-  # Google Lighthouse scores (About page + README badges) are ON by default; set
-  # this repository *variable* to "false" to disable. An optional API key (a
-  # *secret*) raises the PageSpeed Insights rate limit.
-  PAGESPEED: ${{ vars.PAGESPEED }}
-  PAGESPEED_API_KEY: ${{ secrets.PAGESPEED_API_KEY }}
-
-  # Installable PWA (web app manifest + service worker; hides the address bar) is
-  # ON by default — set this repository *variable* to "false" to disable it.
-  PWA: ${{ vars.PWA }}
-
-  # Set to "true" for offline mode: the service worker precaches the whole archive
-  # on any non-cellular connection (Wi-Fi or wired, never mobile data) so the site
-  # works fully offline. Off by default; needs JavaScript.
-  OFFLINE: ${{ vars.OFFLINE }}
-
-  # Videos, .tar.xz attachments, and original MTProto images are offloaded to
-  # this repo's GitHub Releases (kept off the Pages 1 GB quota) by default; set
-  # this repository *variable* to "false" to keep them inline instead.
-  VIDEO_RELEASES: ${{ vars.VIDEO_RELEASES }}
-
-  # Optional MTProto backend — fetches audio / original photos / big videos the
-  # web preview omits. Compiled + run only when TG_SESSION is set (all three are
-  # needed). TG_SESSION is FULL account access — keep it a *secret*. Mint it
-  # locally with `tg2zola login`.
-  TG_API_ID: ${{ secrets.TG_API_ID }}
-  TG_API_HASH: ${{ secrets.TG_API_HASH }}
-  TG_SESSION: ${{ secrets.TG_SESSION }}
-
-  # MTPROTO_IMAGES: original-quality photos are ON by default; set to "false" to
-  # keep the smaller images from Telegram's public web preview instead.
-  # MTPROTO_VIDEOS: fetching poster-only videos that have no YouTube/Instagram
-  # embed is ON by default; set to "false" to disable it (these can be large).
-  # Audio is always fetched.
-  MTPROTO_IMAGES: ${{ vars.MTPROTO_IMAGES }}
-  MTPROTO_VIDEOS: ${{ vars.MTPROTO_VIDEOS }}
-
-  # Archiving other attachments (pdf, zip, rar, …) is on by default; set this
-  # repository *variable* to "false" to disable it.
-  MTPROTO_FILES: ${{ vars.MTPROTO_FILES }}
-
-  # Set to "false" to skip the YouTube liveness check (a removed video otherwise
-  # keeps its local media instead of being replaced by a dead embed).
-  LIVENESS: ${{ vars.LIVENESS }}
-
-  # Per-emoji reaction counts (MTProto backend only) are shown by default; set
-  # this repository *variable* to "false" to hide them.
-  REACTIONS: ${{ vars.REACTIONS }}
-
-  # Archive and display public post discussion comments on post pages and
-  # full-post views by default, promoting channel/admin comment hashtags to
-  # post tags. "false" disables fetching, tag promotion, and display.
-  DISCUSSIONS: ${{ vars.DISCUSSIONS }}
-
-  # If the channel description links to an about.me profile, its bio + social
-  # links + a contact button are added to the About page (on by default); set
-  # this repository *variable* to "false" to disable.
-  ABOUT_ME: ${{ vars.ABOUT_ME }}
-
-  # Set to "true" to also copy the about.me bio text onto the About page (default:
-  # only its photo, social links and contact button are used).
-  ABOUTME_BIO: ${{ vars.ABOUTME_BIO }}
-
-  # Set to "true" to keep the Telegram channel avatar alongside the about.me
-  # photo (default: the avatar is dropped when an about.me photo is shown).
-  ABOUTME_BOTH_IMAGES: ${{ vars.ABOUTME_BOTH_IMAGES }}
-
-  # Wikidata item id (e.g. "Q42") → a statements table on the About page. Any
-  # wikidata.org/wiki/Q… link in a post also gets its own table appended.
-  WIKIDATA: ${{ vars.WIKIDATA }}
-
-  # Set to "true" to collapse in-post Wikidata tables behind a click-to-expand
-  # emoji (the About-page table stays expanded).
-  WIKIDATA_SPOILER: ${{ vars.WIKIDATA_SPOILER }}
-
-  # Hover tooltips for Wikipedia / MediaWiki / Commons / YouTube / Habr links,
-  # plus GitHub repository description, stars, languages, commits and status.
-  # On by default; set to "false" to disable.
-  LINK_TITLES: ${{ vars.LINK_TITLES }}
-
-  # Comma-separated tags to surface as #tag links in the top nav, e.g.
-  # "music, batumi, cooking".
-  TAGS_TO_PAGES: ${{ vars.TAGS_TO_PAGES }}
-
 jobs:
   build-deploy:
     runs-on: ubuntu-latest
-    # GitHub-hosted runners cap a job at 6 h; set it explicitly (a full MTProto
-    # backfill over a large channel can be slow).
-    timeout-minutes: 360
+    timeout-minutes: 120
+
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
-    steps:
-      - uses: actions/checkout@v5
-        with:
-          # Full history so the About page's recent-commits list (git log -10)
-          # shows more than just the latest commit.
-          fetch-depth: 0
-      - uses: dtolnay/rust-toolchain@stable
-      - uses: Swatinem/rust-cache@v2
 
-      - name: Configure Pages
-        id: pages
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Configure GitHub Pages
         uses: actions/configure-pages@v6
 
-      # The `blog` branch is the cache: it holds the prior content + downloaded
-      # media, so we don't re-download everything each run.
-      - name: Restore site from blog branch
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Rust
+        uses: Swatinem/rust-cache@v2
+
+      - name: Restore previous text archive
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
+
           remote="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
-          if git ls-remote --exit-code --heads "$remote" blog >/dev/null 2>&1; then
-            tmp="$RUNNER_TEMP/blog-in"
-            git clone --depth 1 --branch blog "$remote" "$tmp"
-            rm -rf site && mkdir -p site
-            # Theme is re-cloned below; public/ is rebuilt.
-            rsync -a --exclude '/themes' --exclude '/public' "$tmp/site/" site/
-          fi
-          # This inventory is an ephemeral view of GitHub, never a blog-branch
-          # cache. Drop copies left by workflows predating that exclusion.
-          rm -f site/.image-releases.remote.tsv
 
-      # Snapshot only the long-lived media releases. Versioned application
-      # releases are unrelated to the archive and must not inflate its size.
-      # The generator also uses this inventory to trust a confirmed image only
-      # when GitHub still has the exact asset bytes recorded in the manifest.
-      - name: Inventory GitHub Release media
-        if: env.VIDEO_RELEASES != 'false'
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          set -euo pipefail
           mkdir -p site
-          releases="$RUNNER_TEMP/archive-releases.tsv"
-          inventory="$RUNNER_TEMP/image-releases.remote.tsv"
-          : > "$inventory"
-          gh api --paginate "repos/${GITHUB_REPOSITORY}/releases?per_page=100" \
-            --jq '.[] | select(.draft == false) | select(.tag_name == "media" or (.tag_name | startswith("images-"))) | [.id, .tag_name] | @tsv' \
-            > "$releases"
-          total=0
-          while IFS=$'\t' read -r release_id release_tag; do
-            [ -n "$release_id" ] || continue
-            assets="$RUNNER_TEMP/release-assets-${release_id}.tsv"
-            gh api --paginate \
-              "repos/${GITHUB_REPOSITORY}/releases/${release_id}/assets?per_page=100" \
-              --jq '.[] | [.name, .size] | @tsv' > "$assets"
-            while IFS=$'\t' read -r asset_name asset_size; do
-              [ -n "$asset_name" ] || continue
-              if [[ ! "$asset_size" =~ ^[0-9]+$ ]]; then
-                echo "::error::Invalid size for Release asset ${release_tag}/${asset_name}: ${asset_size}"
-                exit 1
-              fi
-              printf '%s\t%s\t%s\n' "$release_tag" "$asset_name" "$asset_size" >> "$inventory"
-              total=$((total + asset_size))
-            done < "$assets"
-          done < "$releases"
-          LC_ALL=C sort -t $'\t' -k1,1 -k2,2 "$inventory" \
-            > site/.image-releases.remote.tsv
-          echo "RELEASES_SIZE_BYTES=$total" >> "$GITHUB_ENV"
-          echo "Archived GitHub Release media: $total bytes"
 
-      - name: Install theme
-        if: env.THEME_REPO != ''
-        run: |
-          set -euo pipefail
-          name=$(basename "${THEME_REPO%.git}")
-          rm -rf site/themes && mkdir -p site/themes
-          git clone --depth 1 "$THEME_REPO" "site/themes/$name"
-          echo "THEME_NAME=$name" >> "$GITHUB_ENV"
+          if git ls-remote --exit-code --heads "$remote" archive >/dev/null 2>&1; then
+            tmp="$RUNNER_TEMP/archive-in"
+            git clone --depth 1 --branch archive "$remote" "$tmp"
+
+            if [ -d "$tmp/site" ]; then
+              rsync -a --delete \
+                --exclude '/public' \
+                --exclude '/themes' \
+                "$tmp/site/" site/
+            fi
+          fi
 
       - name: Install Zola
         run: |
-          curl -fsSL "https://github.com/getzola/zola/releases/download/${ZOLA_VERSION}/zola-${ZOLA_VERSION}-x86_64-unknown-linux-gnu.tar.gz" \
+          curl -fsSL \
+            "https://github.com/getzola/zola/releases/download/${ZOLA_VERSION}/zola-${ZOLA_VERSION}-x86_64-unknown-linux-gnu.tar.gz" \
             | sudo tar -xz -C /usr/local/bin zola
+
           zola --version
 
       - name: Build tg2zola
-        # A confirmed image manifest also needs the MTProto module so Release
-        # URLs remain usable while Telegram credentials are absent or rotating.
-        # Ordinary builds without credentials or a manifest stay lightweight.
         run: |
-          feats=""
-          if [ -f site/.image-releases.json ] \
-            || { [ -n "${TG_API_ID:-}" ] && [ -n "${TG_API_HASH:-}" ] && [ -n "${TG_SESSION:-}" ]; }; then
-            feats="--features mtproto"
-          fi
-          echo "building${feats:+ with mtproto}"
-          cargo build --release --locked $feats
+          cargo build --release --locked
 
-      # Generate with the theme if set; if it (or its build) fails, fall back to
-      # the built-in templates so the blog ALWAYS publishes.
-      - name: Generate + build site
-        env:
-          # Authenticated GitHub API access for repository-link hover metadata.
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Fetch text posts and generate archive
         run: |
           set -euo pipefail
-          # Keep the token scoped to tg2zola itself; Zola and an optional
-          # third-party theme do not need it in their environment.
-          github_api_token="${GH_TOKEN:-}"
-          unset GH_TOKEN
-          BASE="${{ steps.pages.outputs.base_url }}"
-          gen() {
-            local args=(--config tg2zola.toml --site site --init-site --base-url "$BASE")
-            [ -n "${CHANNEL:-}" ] && args+=(--channel "$CHANNEL")
-            [ -n "${REPO_URL:-}" ] && args+=(--repo-url "$REPO_URL")
-            [ -n "${ABOUT:-}" ] && args+=(--about "$ABOUT")
-            [ -n "${TITLE:-}" ] && args+=(--title "$TITLE")
-            [ "${TAGS_FOOTER:-}" = "true" ] && args+=(--tags-footer)
-            [ -n "${PAGES:-}" ] && args+=(--pages "$PAGES")
-            [ -n "${POSTS_PER_PAGE:-}" ] && args+=(--posts-per-page "$POSTS_PER_PAGE")
-            [ -n "${BACKGROUND_DARK_COLOR:-}" ] && args+=(--background-dark-color "$BACKGROUND_DARK_COLOR")
-            [ -n "${BACKGROUND_LIGHT_COLOR:-}" ] && args+=(--background-light-color "$BACKGROUND_LIGHT_COLOR")
-            [ -n "${CSS:-}" ] && args+=(--css "$CSS")
-            [ -n "${FONT:-}" ] && args+=(--font "$FONT")
-            [ -n "${GOOGLE_FONT:-}" ] && args+=(--google-font "$GOOGLE_FONT")
-            [ -n "${GOOGLE_ANALYTICS:-}" ] && args+=(--google-analytics "$GOOGLE_ANALYTICS")
-            [ -n "${YANDEX_METRICA:-}" ] && args+=(--yandex-metrica "$YANDEX_METRICA")
-            [ "${NEXT_PREV:-}" = "false" ] && args+=(--no-next-prev)
-            [ "${TELEGRAM_LINK:-}" = "false" ] && args+=(--no-telegram-link)
-            [ "${RSS:-}" = "false" ] && args+=(--no-rss)
-            [ "${PODCAST:-}" = "false" ] && args+=(--no-podcast)
-            [ "${VIDEO_PODCAST:-}" = "false" ] && args+=(--no-video-podcast)
-            [ -n "${FEDIVERSE_CREATOR:-}" ] && args+=(--fediverse-creator "$FEDIVERSE_CREATOR")
-            [ -n "${TITLE_MAX_LEN:-}" ] && args+=(--title-max-len "$TITLE_MAX_LEN")
-            [ -n "${SEARCH_ENGINE:-}" ] && args+=(--search-engine "$SEARCH_ENGINE")
-            [ -n "${SEARCH_URL:-}" ] && args+=(--search-url "$SEARCH_URL")
-            [ -n "${FOOTER:-}" ] && args+=(--footer "$FOOTER")
-            [ -n "${PAGES_HOST:-}" ] && args+=(--pages-host "$PAGES_HOST")
-            [ -n "${DATE_FORMAT:-}" ] && args+=(--date-format "$DATE_FORMAT")
-            [ -n "${LANGUAGE:-}" ] && args+=(--language "$LANGUAGE")
-            [ "${DERIVE_TITLES:-}" = "true" ] && args+=(--derive-titles)
-            [ "${STRIP_TITLE:-}" = "true" ] && args+=(--strip-title)
-            [ "${LINK_UNDERLINE:-}" = "true" ] && args+=(--link-underline)
-            [ "${POST_HEADER_LINE:-}" = "false" ] && args+=(--no-post-header-line)
-            [ "${YOUTUBE_FACADE:-}" = "true" ] && args+=(--youtube-facade)
-            [ "${CAROUSEL:-}" = "true" ] && args+=(--carousel)
-            [ "${EMBED:-}" = "true" ] && args+=(--embed)
-            [ "${HIDE_NAV:-}" = "true" ] && args+=(--hide-nav)
-            [ "${KEEP_MEDIA:-}" = "true" ] && args+=(--keep-media)
-            [ "${GENIUS:-}" = "false" ] && args+=(--no-genius)
-            [ "${SPOTIFY:-}" = "true" ] && args+=(--spotify)
-            [ "${INSTAGRAM:-}" = "true" ] && args+=(--instagram)
-            [ "${PINTEREST:-}" = "false" ] && args+=(--no-pinterest)
-            [ "${PINTEREST_KEEP_IMAGE:-}" = "true" ] && args+=(--pinterest-keep-image)
-            [ "${BANDCAMP:-}" = "false" ] && args+=(--no-bandcamp)
-            [ "${VK:-}" = "true" ] && args+=(--vk)
-            [ "${RELATED:-}" = "false" ] && args+=(--no-related)
-            [ "${DEDUP:-}" = "false" ] && args+=(--no-dedup)
-            [ "${DEAD_LINKS:-}" = "true" ] && args+=(--dead-links)
-            [ "${PINTEREST_SAVE:-}" = "true" ] && args+=(--pinterest-save)
-            [ "${PAGESPEED:-}" = "false" ] && args+=(--no-pagespeed)
-            [ "${PWA:-}" = "false" ] && args+=(--no-pwa)
-            [ "${OFFLINE:-}" = "true" ] && args+=(--offline)
-            [ "${VIDEO_RELEASES:-}" = "false" ] && args+=(--no-video-releases)
-            [ "${LIVENESS:-}" = "false" ] && args+=(--no-liveness)
-            [ "${REACTIONS:-}" = "false" ] && args+=(--no-reactions)
-            [ "${ABOUT_ME:-}" = "false" ] && args+=(--no-about-me)
-            [ "${ABOUTME_BIO:-}" = "true" ] && args+=(--aboutme-bio)
-            [ "${ABOUTME_BOTH_IMAGES:-}" = "true" ] && args+=(--aboutme-both-images)
-            [ -n "${WIKIDATA:-}" ] && args+=(--wikidata "$WIKIDATA")
-            [ "${WIKIDATA_SPOILER:-}" = "true" ] && args+=(--wikidata-spoiler)
-            [ "${LINK_TITLES:-}" = "false" ] && args+=(--no-link-titles)
-            [ -n "${TAGS_TO_PAGES:-}" ] && args+=(--tags-to-pages "$TAGS_TO_PAGES")
-            [ -n "${1:-}" ] && args+=(--theme "$1")
-            GH_TOKEN="$github_api_token" ./target/release/tg2zola "${args[@]}"
-          }
-          if [ -n "${THEME_NAME:-}" ]; then
-            gen "$THEME_NAME"
-            if zola --root site build --base-url "$BASE"; then
-              exit 0
-            fi
-            echo "::warning::Theme '$THEME_NAME' failed to build — falling back to the built-in templates."
-            rm -rf site/config.toml site/templates
-          fi
-          gen ""
-          zola --root site build --base-url "$BASE"
 
-      # Offload videos, archives, and original images to this repo's Releases,
-      # outside the Pages 1 GB quota. Images use 500-message release buckets so
-      # every bucket stays below GitHub's 1,000-assets-per-release limit.
-      - name: Upload large assets to GitHub Releases
-        if: env.VIDEO_RELEASES != 'false'
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BASE="${{ steps.configure-pages.outputs.base_url }}"
+
+          ./target/release/tg2zola \
+            --config tg2zola.toml \
+            --site site \
+            --init-site \
+            --base-url "$BASE" \
+            --no-media
+
+      - name: Build website
         run: |
           set -euo pipefail
-          if [ -d site/.video-releases ] && [ -n "$(ls -A site/.video-releases 2>/dev/null)" ]; then
-            gh release view media >/dev/null 2>&1 \
-              || gh release create media --title "Media" \
-                   --notes "Large video and archive assets, kept off the Pages quota."
-            gh release upload media site/.video-releases/* --clobber
-          fi
-          if [ -f site/.image-releases.pending.json ]; then
-            for dir in site/.image-releases/*; do
-              [ -d "$dir" ] || continue
-              tag=$(basename "$dir")
-              gh release view "$tag" >/dev/null 2>&1 \
-                || gh release create "$tag" --target "$GITHUB_SHA" --latest=false \
-                     --title "Telegram images ${tag#images-}" \
-                     --notes "Original Telegram images, kept off the Pages quota."
-              files=("$dir"/*)
-              [ -e "${files[0]}" ] || continue
-              release_id=$(gh release view "$tag" --json databaseId --jq '.databaseId')
-              remote="$RUNNER_TEMP/release-assets-${release_id}.tsv"
-              gh api --paginate \
-                "repos/${GITHUB_REPOSITORY}/releases/${release_id}/assets?per_page=100" \
-                --jq '.[] | [.name, .size, .id] | @tsv' > "$remote"
-              uploads=()
-              for file in "${files[@]}"; do
-                name=$(basename "$file")
-                local_size=$(stat --format='%s' "$file")
-                remote_size=$(awk -F '\t' -v name="$name" '$1 == name { print $2; exit }' "$remote")
-                remote_id=$(awk -F '\t' -v name="$name" '$1 == name { print $3; exit }' "$remote")
-                if [ -n "$remote_size" ]; then
-                  if [ "$remote_size" != "$local_size" ]; then
-                    echo "Repairing corrupt Release asset ${tag}/${name}: ${remote_size} bytes, expected ${local_size}."
-                    # Upload and verify replacement bytes under a temporary name
-                    # before removing the canonical asset. A failed upload thus
-                    # leaves the currently published URL untouched.
-                    repair_dir="$RUNNER_TEMP/image-repair-${release_id}"
-                    repair_name="${name}.repair-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT:-0}"
-                    repair_path="$repair_dir/$repair_name"
-                    mkdir -p "$repair_dir"
-                    cp -- "$file" "$repair_path"
-                    gh release upload "$tag" "$repair_path"
-                    gh api --paginate \
-                      "repos/${GITHUB_REPOSITORY}/releases/${release_id}/assets?per_page=100" \
-                      --jq '.[] | [.name, .size, .id] | @tsv' > "$remote"
-                    repair_size=$(awk -F '\t' -v name="$repair_name" '$1 == name { print $2; exit }' "$remote")
-                    repair_id=$(awk -F '\t' -v name="$repair_name" '$1 == name { print $3; exit }' "$remote")
-                    if [ "$repair_size" != "$local_size" ] || [ -z "$repair_id" ]; then
-                      echo "::error::Repair asset ${tag}/${repair_name} was not confirmed at ${local_size} bytes."
-                      exit 1
-                    fi
-                    gh api --method DELETE \
-                      "repos/${GITHUB_REPOSITORY}/releases/assets/${remote_id}"
-                    renamed=false
-                    for attempt in {1..10}; do
-                      if gh api --method PATCH \
-                        "repos/${GITHUB_REPOSITORY}/releases/assets/${repair_id}" \
-                        -f name="$name" >/dev/null; then
-                        renamed=true
-                        break
-                      fi
-                      echo "::warning::Could not rename repair asset (attempt ${attempt}/10)."
-                      sleep "$attempt"
-                    done
-                    if [ "$renamed" != true ]; then
-                      echo "::error::Could not restore canonical Release asset name ${tag}/${name}."
-                      exit 1
-                    fi
-                    continue
-                  fi
-                  echo "Release asset ${tag}/${name} already exists with the expected size."
-                else
-                  uploads+=("$file")
-                fi
-              done
-              if (( ${#uploads[@]} > 0 )); then
-                # Image asset names include Telegram's immutable media id. Never
-                # clobber: a failed replacement must not break the live site.
-                gh release upload "$tag" "${uploads[@]}"
-              fi
-            done
+          zola --root site build \
+            --base-url "${{ steps.configure-pages.outputs.base_url }}"
 
-            # Promotion is driven by the manifest, not by this run's staging
-            # count: source metadata may change without a new upload, and an
-            # empty manifest is valid. Refresh each referenced release and
-            # require every confirmed record to match GitHub's exact byte size.
-            pending="$RUNNER_TEMP/pending-image-assets.tsv"
-            jq -e '.images | type == "array"' site/.image-releases.pending.json >/dev/null
-            jq -r '.images[] | [.tag, .asset, (.bytes | tostring)] | @tsv' \
-              site/.image-releases.pending.json > "$pending"
-            while IFS=$'\t' read -r tag name expected_size; do
-              [ -n "$tag" ] || continue
-              if [[ "$tag" != images-* || -z "$name" || ! "$expected_size" =~ ^[0-9]+$ ]]; then
-                echo "::error::Invalid pending Release image record: ${tag}/${name} (${expected_size} bytes)."
-                exit 1
-              fi
-            done < "$pending"
-            cut -f1 "$pending" | LC_ALL=C sort -u | while IFS= read -r tag; do
-              [ -n "$tag" ] || continue
-              release_id=$(gh release view "$tag" --json databaseId --jq '.databaseId')
-              remote="$RUNNER_TEMP/release-assets-${release_id}.tsv"
-              gh api --paginate \
-                "repos/${GITHUB_REPOSITORY}/releases/${release_id}/assets?per_page=100" \
-                --jq '.[] | [.name, .size] | @tsv' > "$remote"
-              while IFS=$'\t' read -r manifest_tag name expected_size; do
-                [ "$manifest_tag" = "$tag" ] || continue
-                remote_size=$(awk -F '\t' -v name="$name" '$1 == name { print $2; exit }' "$remote")
-                if [ "$remote_size" != "$expected_size" ]; then
-                  echo "::error::Release asset ${tag}/${name} was not confirmed at ${expected_size} bytes."
-                  exit 1
-                fi
-              done < "$pending"
-            done
-            mv site/.image-releases.pending.json site/.image-releases.json
-          fi
-
-      # After the build, list every published file for the service worker to
-      # precache (offline mode only).
-      - name: Write PWA precache list
-        if: env.OFFLINE == 'true'
-        run: ./target/release/tg2zola pwa site/public
-
-      - name: Check Pages artifact size
+      - name: Check archive size
         run: |
           set -euo pipefail
-          bytes=$(tar --create --file=- --directory=site/public . | wc --bytes)
-          echo "Uncompressed Pages artifact: $bytes bytes"
+
+          bytes=$(du -sb site/public | cut -f1)
+
+          echo "Website size: $bytes bytes"
+
           if (( bytes >= 1073741824 )); then
-            echo "::error::Pages artifact is at least 1 GiB; keeping the last good deployment."
+            echo "::error::Website is larger than the allowed 1 GiB limit."
             exit 1
           fi
 
@@ -617,85 +113,46 @@ jobs:
         with:
           path: site/public
 
-      - name: Deploy to GitHub Pages
+      - name: Publish website
         id: deploy
         uses: actions/deploy-pages@v5
 
-      - name: Commit site to blog branch
+      - name: Save text archive
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          git config --global user.name  "github-actions[bot]"
+
+          git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           remote="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
-          work="$RUNNER_TEMP/blog-out"; rm -rf "$work"
-          if git ls-remote --exit-code --heads "$remote" blog >/dev/null 2>&1; then
-            git clone --depth 1 --branch blog "$remote" "$work"
+          work="$RUNNER_TEMP/archive-out"
+
+          rm -rf "$work"
+
+          if git ls-remote --exit-code --heads "$remote" archive >/dev/null 2>&1; then
+            git clone --depth 1 --branch archive "$remote" "$work"
           else
             git clone --depth 1 "$remote" "$work"
-            git -C "$work" checkout --orphan blog
+            git -C "$work" checkout --orphan archive
             git -C "$work" rm -rf . >/dev/null 2>&1 || true
           fi
-          # Mirror content + media + templates; the external theme is re-cloned
-          # each run and the built output is regenerated, so both are excluded.
-          # MTProto's cache can contain Release-backed files above GitHub's
-          # 100 MB Git blob limit, so it must stay out of the blog branch.
+
+          mkdir -p "$work/site"
+
           rsync -a --delete \
             --exclude '/public' \
             --exclude '/themes' \
-            --exclude '/.video-releases' \
-            --exclude '/.image-releases' \
-            --exclude '/.image-releases.remote.tsv' \
-            --exclude '/.mtproto-cache' \
             site/ "$work/site/"
-          # rsync protects excluded destination paths from --delete. Remove the
-          # cache left by older blog snapshots before staging the new snapshot.
-          rm -rf -- "${work:?}/site/.mtproto-cache"
-          rm -rf -- "${work:?}/site/.image-releases"
-          rm -f -- "${work:?}/site/.image-releases.remote.tsv"
-          cd "$work"
-          git add -A -f site
-          if git diff --cached --quiet; then
-            echo "No changes to back up."
-          else
-            git commit -m "blog #${GITHUB_RUN_NUMBER}: $(date -u +%FT%TZ)"
-            git push origin HEAD:blog
-          fi
 
-      # Immutable media-id filenames make uploads retry-safe. Once the new site
-      # and manifest are durable, remove older versions of the same message so a
-      # 500-message bucket cannot grow past GitHub's 1,000-asset limit.
-      - name: Clean superseded image Release assets
-        if: env.VIDEO_RELEASES != 'false'
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          set -euo pipefail
-          manifest=site/.image-releases.json
-          [ -f "$manifest" ] || exit 0
-          jq -e '.images | type == "array"' "$manifest" >/dev/null
-          jq -r '.images[].tag' "$manifest" | LC_ALL=C sort -u | while IFS= read -r tag; do
-            [ -n "$tag" ] || continue
-            release_id=$(gh release view "$tag" --json databaseId --jq '.databaseId')
-            current="$RUNNER_TEMP/current-image-assets-${release_id}.tsv"
-            remote="$RUNNER_TEMP/all-image-assets-${release_id}.tsv"
-            jq -r --arg tag "$tag" \
-              '.images[] | select(.tag == $tag) | [(.message_id | tostring), .asset] | @tsv' \
-              "$manifest" > "$current"
-            gh api --paginate \
-              "repos/${GITHUB_REPOSITORY}/releases/${release_id}/assets?per_page=100" \
-              --jq '.[] | [.name, .id] | @tsv' > "$remote"
-            while IFS=$'\t' read -r name asset_id; do
-              if [[ ! "$name" =~ ^telegram-image-([0-9]+)- ]]; then
-                continue
-              fi
-              message_id=${BASH_REMATCH[1]}
-              keep=$(awk -F '\t' -v id="$message_id" '$1 == id { print $2; exit }' "$current")
-              if [ -n "$keep" ] && [ "$name" != "$keep" ]; then
-                echo "Deleting superseded Release asset ${tag}/${name}; keeping ${keep}."
-                gh api --method DELETE \
-                  "repos/${GITHUB_REPOSITORY}/releases/assets/${asset_id}"
-              fi
-            done < "$remote"
-          done
+          cd "$work"
+
+          git add -A -f site
+
+          if git diff --cached --quiet; then
+            echo "No archive changes."
+          else
+            git commit -m "Update Bours1300 text archive"
+            git push origin HEAD:archive
+          fi
