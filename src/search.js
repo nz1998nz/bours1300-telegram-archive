@@ -1,170 +1,204 @@
 
 (function () {
+  'use strict';
+
+  function normalize(value) {
+    return String(value || '')
+      .normalize('NFC')
+      .replace(/[يى]/g, 'ی')
+      .replace(/ك/g, 'ک')
+      .replace(/[ۀة]/g, 'ه')
+      .replace(/ـ/g, '')
+      .replace(/[\u064B-\u065F\u0670]/g, '')
+      .replace(/[\u200c\u200d]/g, ' ')
+      .replace(/\s+/g, ' ')
+      .toLowerCase()
+      .trim();
+  }
+
   function startSearch() {
-    const input =
-      document.getElementById('site-search') ||
-      document.querySelector('.site-search input') ||
-      document.querySelector('input[type="search"]');
+    var input = document.getElementById('site-search');
+    var results = document.getElementById('search-results');
 
     if (!input) {
-      console.error('Search: input not found');
+      console.error('Search: search input not found.');
       return;
     }
-
-    let results = document.getElementById('search-results');
 
     if (!results) {
       results = document.createElement('ul');
       results.id = 'search-results';
+      results.className = 'search-results';
       input.parentNode.appendChild(results);
     }
 
+    function clearResults() {
+      results.replaceChildren();
+      results.hidden = true;
+    }
+
     function showMessage(message) {
-      results.innerHTML = '<li>' + message + '</li>';
+      results.replaceChildren();
+      var li = document.createElement('li');
+      li.textContent = message;
+      results.appendChild(li);
       results.hidden = false;
     }
 
-    function normalize(value) {
-      return String(value || '')
-        .replace(/[يى]/g, 'ی')
-        .replace(/ك/g, 'ک')
-        .replace(/[ۀة]/g, 'ه')
-        .replace(/[\u064B-\u065F\u0670]/g, '')
-        .replace(/\u200c/g, ' ')
-        .replace(/\s+/g, ' ')
-        .toLowerCase()
-        .trim();
+    function addResult(url, title, preview) {
+      var li = document.createElement('li');
+      var link = document.createElement('a');
+
+      link.href = url || '#';
+      link.textContent = title || preview || 'مشاهده مطلب';
+
+      li.appendChild(link);
+
+      if (preview && preview !== title) {
+        var p = document.createElement('p');
+        p.textContent = preview;
+        li.appendChild(p);
+      }
+
+      results.appendChild(li);
     }
 
-    function escapeHTML(value) {
-      return String(value).replace(/[&<>"']/g, function (c) {
-        return {
-          '&': '&amp;',
-          '<': '&lt;',
-          '>': '&gt;',
-          '"': '&quot;',
-          "'": '&#39;'
-        }[c];
-      });
+    function getFuseDocuments(index) {
+      if (Array.isArray(index)) return index;
+
+      if (index && Array.isArray(index.documents)) {
+        return index.documents;
+      }
+
+      return null;
     }
 
-    if (!window.elasticlunr) {
-      showMessage('خطا: کتابخانه جست‌وجو بارگذاری نشده است.');
+    function getElasticDocuments(index) {
+      if (!window.elasticlunr || !index) return [];
+
+      try {
+        var loaded = window.elasticlunr.Index.load(index);
+        var store = loaded.documentStore;
+        var docs = store && store.docs ? store.docs : {};
+
+        return Object.keys(docs).map(function (ref) {
+          var doc = docs[ref] || {};
+
+          try {
+            if (store.getDoc) {
+              doc = store.getDoc(ref) || doc;
+            }
+          } catch (e) {}
+
+          return {
+            url: doc.url || doc.permalink || ref,
+            title: doc.title || '',
+            body: doc.body || '',
+            description: doc.description || '',
+            _ref: ref
+          };
+        });
+      } catch (error) {
+        console.error('Elasticlunr loading error:', error);
+        return [];
+      }
+    }
+
+    var index = window.searchIndex;
+
+    if (!index) {
+      showMessage('شاخص جست‌وجو بارگذاری نشده است. صفحه را دوباره بارگذاری کن.');
       return;
     }
 
-    if (!window.searchIndex) {
-      showMessage('خطا: شاخص جست‌وجو بارگذاری نشده است.');
+    var documents = getFuseDocuments(index);
+
+    if (!documents) {
+      documents = getElasticDocuments(index);
+    }
+
+    if (!documents.length) {
+      showMessage('شاخص جست‌وجو خالی است یا قالب آن شناخته نشد.');
       return;
     }
 
-    let index;
+    function search(query) {
+      var normalizedQuery = normalize(query);
 
-    try {
-      index = window.elasticlunr.Index.load(window.searchIndex);
-    } catch (error) {
-      showMessage('خطا در خواندن شاخص: ' + escapeHTML(error.message));
-      return;
-    }
-
-    const store = index.documentStore;
-    const docs = store && store.docs ? store.docs : {};
-    const refs = Object.keys(docs);
-
-    if (!refs.length) {
-      showMessage('شاخص بارگذاری شد، اما هیچ سندی داخل آن نیست.');
-      return;
-    }
-
-    results.hidden = true;
-    results.innerHTML = '';
-
-    function search(term) {
-      const query = normalize(term);
-
-      if (!query) {
-        results.innerHTML = '';
-        results.hidden = true;
+      if (!normalizedQuery) {
+        clearResults();
         return;
       }
 
-      const words = query.split(' ').filter(Boolean);
-      const found = [];
+      var words = normalizedQuery.split(' ').filter(Boolean);
 
-      refs.forEach(function (ref) {
-        let doc = {};
+      var matches = documents.filter(function (doc) {
+        var text = normalize([
+          doc.title,
+          doc.body,
+          doc.description,
+          doc.content,
+          doc.url,
+          doc.path
+        ].join(' '));
 
-        try {
-          doc = store.getDoc(ref) || docs[ref] || {};
-        } catch (error) {
-          doc = docs[ref] || {};
-        }
-
-        let content = '';
-
-        try {
-          content = JSON.stringify(doc);
-        } catch (error) {
-          content = String(doc);
-        }
-
-        content = normalize(content);
-
-        if (words.every(function (word) {
-          return content.includes(word);
-        })) {
-          found.push({ ref: ref, doc: doc });
-        }
+        return words.every(function (word) {
+          return text.indexOf(word) !== -1;
+        });
       });
 
-      if (!found.length) {
+      results.replaceChildren();
+
+      if (!matches.length) {
         showMessage('نتیجه‌ای برای این عبارت پیدا نشد.');
         return;
       }
 
-      results.innerHTML = found.slice(0, 20).map(function (item) {
-        const doc = item.doc || {};
-        const title = doc.title || item.ref;
-        const body = doc.body || doc.description || '';
-        const preview = String(body || title)
+      matches.slice(0, 30).forEach(function (doc) {
+        var title = doc.title || doc.url || 'مطلب آرشیو';
+        var body = doc.description || doc.body || doc.content || '';
+        var preview = String(body)
           .replace(/\s+/g, ' ')
+          .trim()
           .slice(0, 180);
 
-        return '<li><a href="' + escapeHTML(item.ref) + '">' +
-          escapeHTML(preview || title) +
-          '</a></li>';
-      }).join('');
+        addResult(doc.url || doc.path || '#', title, preview);
+      });
 
       results.hidden = false;
     }
 
-    let timer;
+    var timer = null;
 
     input.addEventListener('input', function () {
-      clearTimeout(timer);
+      if (timer) clearTimeout(timer);
 
       timer = setTimeout(function () {
         try {
           search(input.value);
         } catch (error) {
-          showMessage('خطای جست‌وجو: ' + escapeHTML(error.message));
+          console.error('Search error:', error);
+          showMessage('در اجرای جست‌وجو خطایی رخ داد.');
         }
-      }, 200);
+      }, 180);
     });
 
     input.addEventListener('keydown', function (event) {
       if (event.key === 'Escape') {
-        results.hidden = true;
+        clearResults();
       }
     });
 
     document.addEventListener('click', function (event) {
-      if (event.target !== input && !results.contains(event.target)) {
+      if (
+        event.target !== input &&
+        !results.contains(event.target)
+      ) {
         results.hidden = true;
       }
     });
 
-    showMessage('موتور جست‌وجو آماده است. تعداد اسناد: ' + refs.length);
+    console.log('Search ready. Documents:', documents.length);
   }
 
   if (document.readyState === 'loading') {
