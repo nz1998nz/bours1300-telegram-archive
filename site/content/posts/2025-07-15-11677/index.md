@@ -8,6 +8,7 @@ days = ["2025-07-15"]
 tags = ["غویتا"]
 
 [extra]
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-11677'><h2 id='comments-heading-11677'>Comments (2)</h2><ol class='discussion-comments'><li id='comment-1674304263-149385'><div class='comment-meta'><span class='comment-author'>░Mohsen░</span> · <a href='https://t.me/Bours1300/11677?comment=149385'><time datetime='2025-07-17T15:10:06+00:00'>2025-07-17 15:10 +00:00</time></a></div><div class='comment-body'>هیچوقت پولتون رو به بورس نیارین، اگه آوردین، غویتا نخرین.</div></li><li id='comment-1674304263-149388'><div class='comment-meta'><span class='comment-author'>....</span> · <a href='https://t.me/Bours1300/11677?comment=149388'><time datetime='2025-07-17T18:03:35+00:00'>2025-07-17 18:03 +00:00</time></a></div><a class='comment-parent' href='#comment-1674304263-149385'>Reply to comment #149385</a><div class='comment-body'>پس قیمتش رو به ذهنت نگهدار تا بعدن</div></li></ol><p><a href='https://t.me/Bours1300/11677?comment=0'>Reply on Telegram</a></p></section>"
 id = 11677
 day = "2025-07-15"
 tg_url = "https://t.me/Bours1300/11677"
