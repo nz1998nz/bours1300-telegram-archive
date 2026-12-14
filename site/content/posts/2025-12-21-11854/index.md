@@ -7,6 +7,7 @@ description = "انتظار سود ۳۰ درصد برای این سهم را د�
 days = ["2025-12-21"]
 
 [extra]
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-11854'><h2 id='comments-heading-11854'>Comments (2)</h2><ol class='discussion-comments'><li id='comment-1674304263-152647'><div class='comment-meta'><span class='comment-author'>محرمی ک</span> · <a href='https://t.me/Bours1300/11854?comment=152647'><time datetime='2025-12-21T08:04:09+00:00'>2025-12-21 08:04 +00:00</time></a></div><div class='comment-body'>کدو سهمه</div></li><li id='comment-1674304263-152657'><div class='comment-meta'><span class='comment-author'>آران</span> · <a href='https://t.me/Bours1300/11854?comment=152657'><time datetime='2025-12-21T14:52:37+00:00'>2025-12-21 14:52 +00:00</time></a></div><a class='comment-parent' href='#comment-1674304263-152647'>Reply to comment #152647</a><div class='comment-body'>تمحرکه 😊</div></li></ol><p><a href='https://t.me/Bours1300/11854?comment=0'>Reply on Telegram</a></p></section>"
 id = 11854
 day = "2025-12-21"
 tg_url = "https://t.me/Bours1300/11854"

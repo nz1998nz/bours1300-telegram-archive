@@ -8,6 +8,7 @@ days = ["2026-01-07"]
 tags = ["هامون"]
 
 [extra]
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-11872'><h2 id='comments-heading-11872'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-1674304263-152963'><div class='comment-meta'><span class='comment-author'>ஜ۩۩ஜ OMID ஜ۩۩ஜ</span> · <a href='https://t.me/Bours1300/11872?comment=152963'><time datetime='2026-01-07T15:04:00+00:00'>2026-01-07 15:04 +00:00</time></a></div><div class='comment-body'>امروز #هامون خریدم و ۱.۵ درصد ضررم <br>برا هفته پیش رو نگهداری کنم یا بفروشم ؟<br>سپاس</div></li></ol><p><a href='https://t.me/Bours1300/11872?comment=0'>Reply on Telegram</a></p></section>"
 id = 11872
 day = "2026-01-07"
 tg_url = "https://t.me/Bours1300/11872"

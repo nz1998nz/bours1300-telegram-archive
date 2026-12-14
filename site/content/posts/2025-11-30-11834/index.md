@@ -7,6 +7,7 @@ description = "در رابطه با طلای 12 میلیون تومنی و ای�
 days = ["2025-11-30"]
 
 [extra]
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-11834'><h2 id='comments-heading-11834'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-1674304263-152183'><div class='comment-meta'><span class='comment-author'>Ahmad Rahimi</span> · <a href='https://t.me/Bours1300/11834?comment=152183'><time datetime='2025-12-01T09:59:25+00:00'>2025-12-01 09:59 +00:00</time></a></div><div class='comment-body'>عالی بود</div></li></ol><p><a href='https://t.me/Bours1300/11834?comment=0'>Reply on Telegram</a></p></section>"
 id = 11834
 day = "2025-11-30"
 tg_url = "https://t.me/Bours1300/11834"

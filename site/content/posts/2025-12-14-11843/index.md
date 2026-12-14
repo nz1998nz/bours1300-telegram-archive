@@ -8,6 +8,7 @@ days = ["2025-12-14"]
 tags = ["طلا"]
 
 [extra]
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-11843'><h2 id='comments-heading-11843'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-1674304263-152484'><div class='comment-meta'><span class='comment-author'>Ehsan :/</span> · <a href='https://t.me/Bours1300/11843?comment=152484'><time datetime='2025-12-14T06:02:38+00:00'>2025-12-14 06:02 +00:00</time></a></div><div class='comment-body'>سکه ۳ شنبه آخرین حراج ساله دولت میخواد تو پاچه مردم کنه گرون میکنه</div></li></ol><p><a href='https://t.me/Bours1300/11843?comment=0'>Reply on Telegram</a></p></section>"
 id = 11843
 day = "2025-12-14"
 tg_url = "https://t.me/Bours1300/11843"

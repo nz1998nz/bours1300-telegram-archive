@@ -8,6 +8,7 @@ days = ["2025-10-28"]
 tags = ["ونیرو"]
 
 [extra]
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-11809'><h2 id='comments-heading-11809'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-1674304263-151380'><div class='comment-meta'><span class='comment-author'>░Mohsen░</span> · <a href='https://t.me/Bours1300/11809?comment=151380'><time datetime='2025-10-29T05:58:30+00:00'>2025-10-29 05:58 +00:00</time></a></div><div class='comment-body'>تا زمانی که سه درصدیه فایده نداره</div></li></ol><p><a href='https://t.me/Bours1300/11809?comment=0'>Reply on Telegram</a></p></section>"
 id = 11809
 day = "2025-10-28"
 tg_url = "https://t.me/Bours1300/11809"
