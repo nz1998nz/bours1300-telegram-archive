@@ -18,7 +18,7 @@ next_body = "#خودرو لگ دوم شروع کرد؟"
 prev_id = 11292
 prev_title = ""
 prev_body = "#غبهنوش\nورود پول +حمایت معتبر"
-views = 202
+views = 203
 forwarded_from = "Arman"
 ids = [11293]
 +++

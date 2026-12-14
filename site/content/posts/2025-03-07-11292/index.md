@@ -18,7 +18,7 @@ next_body = "#کترام"
 prev_id = 11291
 prev_title = ""
 prev_body = "#غگلپا\nورود پول هوشمند داشته و تکنیکالی هم روی حمایت معتبر و خوبی هست"
-views = 225
+views = 226
 forwarded_from = "Arman"
 ids = [11292]
 

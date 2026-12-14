@@ -18,7 +18,7 @@ next_body = "#غبهنوش\nورود پول +حمایت معتبر"
 prev_id = 11290
 prev_title = ""
 prev_body = "#وپارس\nبه نظر می رسه مجدد هوس تاچ مقاومت مهمه رو داره ...\n۱۲.۱۵"
-views = 222
+views = 223
 forwarded_from = "Arman"
 ids = [11291]
 

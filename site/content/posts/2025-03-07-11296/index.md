@@ -18,7 +18,7 @@ next_body = "#اهرم\nبه حوالی صفر تابلو رسیده\nاز دی�
 prev_id = 11295
 prev_title = ""
 prev_body = "#وسپهر واگرایی مثبت اگه امروز پیووت بده"
-views = 224
+views = 225
 forwarded_from = "Arman"
 ids = [11296]
 +++

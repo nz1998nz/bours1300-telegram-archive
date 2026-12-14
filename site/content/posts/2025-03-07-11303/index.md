@@ -18,7 +18,7 @@ next_body = "#ولصنم\n🟢ورود پول هوشمند\n🟠 حجم خرید
 prev_id = 11302
 prev_title = ""
 prev_body = "#ریپل\nطبق تحلیل و بسمت bsl های مسیر بالا"
-views = 230
+views = 231
 forwarded_from = "Arman"
 ids = [11303]
 

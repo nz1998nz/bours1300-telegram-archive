@@ -18,7 +18,7 @@ next_body = "#وبملت\nآپدیت"
 prev_id = 11296
 prev_title = ""
 prev_body = "#link\nمجدد\nآپدیت"
-views = 231
+views = 232
 forwarded_from = "Arman"
 ids = [11297]
 
