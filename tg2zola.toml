@@ -52,7 +52,7 @@ base_url = "https://nz1998nz.github.io/bours1300-telegram-archive/"
 # Header search box. search_engine: google (default, JS-free form), duckduckgo,
 # yandex, bing, or none. search_url overrides it with a custom prefix the typed
 # query is appended to on Enter (adds a tiny inline handler).
-# search_engine = "google"
+search_engine = "elasticlunr"
 # search_url = "https://duckduckgo.com/?q=site%3Aexample.com%20"
 
 # Footer content — plain text, Markdown or HTML. Empty = no footer.
