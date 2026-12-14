@@ -89,11 +89,11 @@ jobs:
             --base-url "$BASE" \
             --no-media
 
-      - name: Build website
+            - name: Build website
         run: |
           set -euo pipefail
           zola --root site build \
-            --base-url "${{ steps.configure-pages.outputs.base_url }}"
+            --base-url "https://nz1998nz.github.io/bours1300-telegram-archive/"
 
       - name: Check archive size
         run: |
