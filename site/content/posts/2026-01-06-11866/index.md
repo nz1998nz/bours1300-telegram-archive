@@ -17,7 +17,7 @@ next_body = "براتون چه هدیه ی زیبائی بود #هامون ، د
 prev_id = 11865
 prev_title = ""
 prev_body = "#هامون کد به کد کرد ک صف خرید قوی دارد."
-views = 263
+views = 264
 ids = [11866]
 
 [[extra.related]]

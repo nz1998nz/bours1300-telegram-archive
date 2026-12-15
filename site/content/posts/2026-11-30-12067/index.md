@@ -17,7 +17,7 @@ next_body = "true==function()\n{\nif([ih][0].PClosing!=(pc) && [ih][0].ZTotTran!
 prev_id = 12054
 prev_title = ""
 prev_body = "// 1️⃣ رشد با حجم مشکوک (تأییدشده)\nvolumecondition = (tvol) &gt; 2 [is5] // حجم معاملات &gt; 2x میانگین حجم 3 ماه\n// 2️⃣ شکست مقاومت کوتاه‌مدت\nresistance = Math.max([ih][0].PriceMax, [ih][1].PriceMax, [ih][2].PriceMax, [ih][3].PriceMax, [ih][4].PriceMax)\nbreakoutcondition = (pmax) &gt; resistance\n// 3️⃣ الگوی کندلی صعودی (ماروبوزو/انگلفینگ)\nbodysize = Math.abs((pc) - (pf))\ntotalrange = (pmax) - (pmin)\nmarubozu = ((pc) &gt; (pf)) && ((bodysize / totalrange) &gt; 0.8) // بدنه &gt; 80% کندل\nbullishengulfing = ((pc) &gt; (pf)) && ([ih][0].PClosing &lt; [ih][0].PriceFirst) && ((pf) &lt; [ih][0].PClosing) && ((pc) &gt; [ih][0].PriceFirst)\ncandlecondition = marubozu || bullishengulfing\n// 4️⃣ تقاطع میانگین متحرک (EMA)\nemashort = ((pc) 2 + [ih][0].PClosing 1.8 + [ih][1].PClosing 1.6 + [ih][2].PClosing 1.4 + [ih][3].PClosing 1.2) / 7.8\nemalong = ((pc) + [ih][0].PClosing + [ih][1].PClosing + [ih][2].PClosing + [ih][3].PClosing + [ih][4].PClosing) / 6\nemacross = emashort &gt; emalong &&…"
-views = 186
+views = 188
 ids = [12067, 12070]
 +++
 

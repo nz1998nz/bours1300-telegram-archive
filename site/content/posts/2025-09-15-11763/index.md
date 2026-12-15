@@ -21,18 +21,13 @@ prev_body = "#کلید\nآپدیت"
 views = 112
 forwarded_from = "مشاوره سرمایه گذاری کاریزما(بورس)"
 forwarded_from_url = "https://t.me/SAHIMOCHANNEL_832/19584"
-forwarded_from_title = "شرکت مشاوره سرمایه گذاری کاریزما تحلیل با شناسه ملی 1401234359 _شماره ثبت 5838 ⛔️سلب مسئولیت: محتوای کانال نظرات شخصی نگارنده هستند.... · 2 111 subscribers"
+forwarded_from_title = "شرکت مشاوره سرمایه گذاری کاریزما تحلیل با شناسه ملی 1401234359 _شماره ثبت 5838 ⛔️سلب مسئولیت: محتوای کانال نظرات شخصی نگارنده هستند.... · 2 113 subscribers"
 ids = [11763]
 
 [[extra.related]]
 path = "@/posts/2026-07-20-11974/index.md"
 label = "#شتران"
 date = "2026-07-20"
-
-[[extra.related]]
-path = "@/posts/2025-02-24-11260/index.md"
-label = "#شتران/آپدیت"
-date = "2025-02-24"
 
 [[extra.related]]
 path = "@/posts/2026-11-14-12036/index.md"

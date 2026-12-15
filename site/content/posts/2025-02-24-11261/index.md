@@ -15,9 +15,6 @@ og_image = "5899739168991464315_1373640068_456248187.jpg"
 next_id = 11262
 next_title = ""
 next_body = "#خگستر\nکلاسیک کارها خوب درک میکنن..."
-prev_id = 11260
-prev_title = ""
-prev_body = "#شتران/آپدیت"
 views = 292
 ids = [11261]
 

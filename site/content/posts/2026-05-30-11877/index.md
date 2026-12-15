@@ -16,7 +16,7 @@ next_body = "«مشاوره سرمایه گذاری کاریزما تحلیل »
 prev_id = 11876
 prev_title = ""
 prev_body = "✅کانال ایتا"
-views = 227
+views = 228
 ids = [11877]
 +++
 

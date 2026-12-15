@@ -2,6 +2,60 @@
   "version": 1,
   "channel": "Bours1300",
   "posts": {
+    "11438": [
+      {
+        "peer_id": 1674304263,
+        "root_id": 148750,
+        "post_id": 11438,
+        "comments": [
+          {
+            "id": 148751,
+            "author": "Ehsan :/",
+            "date": "2025-05-13T09:29:31+00:00",
+            "body_html": "این همه اخبار خوب توافق. پالایشی ها و خریدار برای خساپا و... یعنی هیچ؟!!",
+            "reply_to": null,
+            "has_media": false,
+            "by_channel": false
+          },
+          {
+            "id": 148752,
+            "author": "....",
+            "date": "2025-05-13T09:32:35+00:00",
+            "body_html": "متن یکبار دیگه بخون",
+            "reply_to": 148751,
+            "has_media": false,
+            "by_channel": false
+          },
+          {
+            "id": 148753,
+            "author": "....",
+            "date": "2025-05-13T09:33:08+00:00",
+            "body_html": "گفته هیجانی نباشیم",
+            "reply_to": 148751,
+            "has_media": false,
+            "by_channel": false
+          }
+        ]
+      }
+    ],
+    "11458": [
+      {
+        "peer_id": 1674304263,
+        "root_id": 148831,
+        "post_id": 11458,
+        "comments": [
+          {
+            "id": 148841,
+            "author": "E.S",
+            "date": "2025-05-24T10:31:08+00:00",
+            "body_html": "در نمادهایی که اعلام کردید فقط بهپاک تولید کننده روغن خام هست و منتفع از افزایش قیمت روغن خام<br><br>بقیه نمادها مصرف کننده روغن خام هستند بعنوان ماده اولیه برای تولید روغن خوراکی",
+            "reply_to": null,
+            "has_media": false,
+            "by_channel": false
+          }
+        ]
+      }
+    ],
     "11465": [
       {
         "peer_id": 1674304263,
@@ -300,6 +354,6 @@
       }
     ]
   },
-  "next_post_id": 11461,
-  "newest_post_id": 12091
+  "next_post_id": 11356,
+  "newest_post_id": 12094
 }

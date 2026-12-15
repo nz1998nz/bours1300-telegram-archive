@@ -18,7 +18,7 @@ next_body = "(function () {\nif (![ih] || [ih].length 0 && [ih][i].PClosing 0)\n
 prev_id = 12077
 prev_title = ""
 prev_body = "#fvg\n//<<<<<<<<<<<< تعیین مقادیر مد نظر <<<<<<<<<<<<<<<<<\nvar kmiddleCandleLen = 3 // طول بدنه کندل میانی به درصد\nvar indent = 0.5 // درصد مجاز نفوذ بدنه کندل ها در کندل میانی\n//<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nfunction fnGolden() { // Data Shift\n//== اگر باراول هست: حذف رکورد روزهای با حجم صفر ===\nvar vFixed = 0; if (typeof [ih].fixed == 'undefined') [ih].fixed = 1; else vFixed = 1;\nif (vFixed == 0) { let p = 0; while (p (pf) && [ih][1].PDrCotVal (1 + (kmiddleCandleLen / 100)) [ih][1].PriceFirst && [ih][2].PDrCotVal [ih][2].PriceFirst &&\n(pl) [ih][1].PDrCotVal && [ih][1].PDrCotVal [ih][2].PDrCotVal &&\n(pf) (1 - (indent / 100)) [ih][1].PDrCotVal && [ih][2].PDrCotVal [ih][2].PDrCotVal &&\n(pmin) [ih][1].PriceFirst) {\n(cfield0) = (pl)\nreturn true;\n}\n}()"
-views = 195
+views = 196
 ids = [12078]
 +++
 

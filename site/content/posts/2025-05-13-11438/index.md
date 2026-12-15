@@ -7,6 +7,7 @@ description = "وضعیت امروز بازار بورس امروز بازار �
 days = ["2025-05-13"]
 
 [extra]
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-11438'><h2 id='comments-heading-11438'>Comments (3)</h2><ol class='discussion-comments'><li id='comment-1674304263-148751'><div class='comment-meta'><span class='comment-author'>Ehsan :/</span> · <a href='https://t.me/Bours1300/11438?comment=148751'><time datetime='2025-05-13T09:29:31+00:00'>2025-05-13 09:29 +00:00</time></a></div><div class='comment-body'>این همه اخبار خوب توافق. پالایشی ها و خریدار برای خساپا و... یعنی هیچ؟!!</div></li><li id='comment-1674304263-148752'><div class='comment-meta'><span class='comment-author'>....</span> · <a href='https://t.me/Bours1300/11438?comment=148752'><time datetime='2025-05-13T09:32:35+00:00'>2025-05-13 09:32 +00:00</time></a></div><a class='comment-parent' href='#comment-1674304263-148751'>Reply to comment #148751</a><div class='comment-body'>متن یکبار دیگه بخون</div></li><li id='comment-1674304263-148753'><div class='comment-meta'><span class='comment-author'>....</span> · <a href='https://t.me/Bours1300/11438?comment=148753'><time datetime='2025-05-13T09:33:08+00:00'>2025-05-13 09:33 +00:00</time></a></div><a class='comment-parent' href='#comment-1674304263-148751'>Reply to comment #148751</a><div class='comment-body'>گفته هیجانی نباشیم</div></li></ol><p><a href='https://t.me/Bours1300/11438?comment=0'>Reply on Telegram</a></p></section>"
 id = 11438
 day = "2025-05-13"
 tg_url = "https://t.me/Bours1300/11438"

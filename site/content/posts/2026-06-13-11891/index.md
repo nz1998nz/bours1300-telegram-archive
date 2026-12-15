@@ -18,7 +18,7 @@ next_body = "#بنکر دیتا نداره شبیه کف دوقلو یا محد�
 prev_id = 11890
 prev_title = ""
 prev_body = "🧮 52 همت ارزش سفارش های سرخطی خرید"
-views = 196
+views = 197
 ids = [11891]
 
 [[extra.related]]

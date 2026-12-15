@@ -18,7 +18,7 @@ next_body = "#نبابک سهم کف تکنیکاله ولی گزارش و بن�
 prev_id = 11891
 prev_title = ""
 prev_body = "#شاخص خودرو"
-views = 197
+views = 198
 ids = [11892]
 +++
 

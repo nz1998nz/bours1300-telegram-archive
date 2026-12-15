@@ -8,6 +8,7 @@ days = ["2025-05-24"]
 tags = ["بهپاک", "غمارگ", "غکورش", "غبشهر", "غپونه"]
 
 [extra]
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-11458'><h2 id='comments-heading-11458'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-1674304263-148841'><div class='comment-meta'><span class='comment-author'>E.S</span> · <a href='https://t.me/Bours1300/11458?comment=148841'><time datetime='2025-05-24T10:31:08+00:00'>2025-05-24 10:31 +00:00</time></a></div><div class='comment-body'>در نمادهایی که اعلام کردید فقط بهپاک تولید کننده روغن خام هست و منتفع از افزایش قیمت روغن خام<br><br>بقیه نمادها مصرف کننده روغن خام هستند بعنوان ماده اولیه برای تولید روغن خوراکی</div></li></ol><p><a href='https://t.me/Bours1300/11458?comment=0'>Reply on Telegram</a></p></section>"
 id = 11458
 day = "2025-05-24"
 tg_url = "https://t.me/Bours1300/11458"
@@ -20,7 +21,7 @@ prev_body = "چشم‌انداز بازار بورس در هفته پیش‌رو
 views = 125
 forwarded_from = "مشاوره سرمایه گذاری کاریزما(بورس)"
 forwarded_from_url = "https://t.me/SAHIMOCHANNEL_832/17544"
-forwarded_from_title = "شرکت مشاوره سرمایه گذاری کاریزما تحلیل با شناسه ملی 1401234359 _شماره ثبت 5838 ⛔️سلب مسئولیت: محتوای کانال نظرات شخصی نگارنده هستند.... · 2 111 subscribers"
+forwarded_from_title = "شرکت مشاوره سرمایه گذاری کاریزما تحلیل با شناسه ملی 1401234359 _شماره ثبت 5838 ⛔️سلب مسئولیت: محتوای کانال نظرات شخصی نگارنده هستند.... · 2 113 subscribers"
 ids = [11458]
 
 [[extra.related]]

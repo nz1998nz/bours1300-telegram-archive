@@ -14,7 +14,7 @@ template = "page.html"
 
 <https://t.me/Bours1400>
 
-**720** subscribers · **4.35K** images · **99** videos · **46** files · **444** links · **6** audios
+**720** subscribers · **4.35K** images · **99** videos · **47** files · **444** links · **6** audios
 
 🎧 Podcast: [audio](https://nz1998nz.github.io/bours1300-telegram-archive/podcast.xml) · [video](https://nz1998nz.github.io/bours1300-telegram-archive/video-podcast.xml)
 
@@ -29,11 +29,11 @@ In the git repository: **2.5 MB** — **0%** of the [1 GB GitHub Pages limit](ht
 By kind:
 
 - **Text** 2.5 MB
-- **Other** 48.0 KB
+- **Other** 48.8 KB
 
 Largest files:
 
-- 59.2 KB — calendar.md
+- 59.0 KB — calendar.md
 - [25.5 KB — index.md](@/posts/2026-11-29-12054/index.md "// 1️⃣ رشد با حجم مشکوک (تأییدشده) volumecondition = (tvol) &gt; 2 [is5] // حجم معاملات &gt; 2x میانگین حجم 3 ماه // 2️⃣ شکست مقاومت کوتاه‌مدت resistance = Math.max([ih][0].PriceMax, [ih][1].PriceMax, [ih][2].PriceMax, [ih][3].PriceMax, [ih][4].PriceMax) breakoutcondition = (pmax) &gt; resistance //…")
 - [25.0 KB — index.md](@/posts/2026-11-29-12041/index.md "true == function() { var validDays = []; for (var i = 0; i 0 && [ih][i].PClosing 0) { validDays.push([ih][i]); } } if (validDays.length validDays.length) return 0; var sum = 0; for (var i = index; i -100 && currentCCI previousCCI && currentCCI 3) return false; if (yesterdayRange 3) return false; if …")
 - 17.4 KB — elasticlunr.min.js
@@ -44,9 +44,9 @@ Largest files:
 - [10.6 KB — index.md](@/posts/2025-06-28-11617/index.md "🔈 رصد عملکرد شرکت‌های بورسی منتخب (خرداد)📊 ✅ #غدام | خوراک دام پارس 🗣 مبلغ فروش: ۲۴۰,۳۳۵ میلیون ریال 🗣 نسبت به مدت مشابه سال قبل: رشد ۱۳۶٪ 🔗 عملکرد ۶ ماهه: 🗣 مبلغ فروش: ۱,۱۹۴,۰۱۵ میلیون ریال 🗣 نسبت به مدت مشابه سال قبل: رشد ۴۰٪ ✅ #غفارس | شیر پاستوریزه پگاه فارس 🗣 مبلغ فروش: ۳,۸۱۸,۵۵۲ میلیون ریال 🗣 …")
 - [10.0 KB — index.md](@/posts/2025-11-09-11827/index.md "📊 روند سهام گروه غذایی #غکورش حمایت 480، مقاومت 530 #وبشهر حمایت 580، مقاومت 650 #غصینو حمایت 920، مقاومت 1000 #غبشهر حمایت 290، مقاومت 330 #غپینو حمایت 520، مقاومت 600 #غزر حمایت 220، مقاومت 250 #عالیس حمایت 470، مقاومت 550 #خودکفا حمایت 630، مقاومت 700 #غگل حمایت 340، مقاومت 400 #غمهرا حمایت 1200،…")
 
-Generated in **1m 40s**.
+Generated in **2m 1s**.
 
-Last updated **2026-12-14 18:23 UTC** · [build log](https://github.com/nz1998nz/bours1300-telegram-archive/actions/runs/49358933686)
+Last updated **2026-12-15 14:52 UTC** · [build log](https://github.com/nz1998nz/bours1300-telegram-archive/actions/runs/49567618994)
 
 
 
@@ -58,4 +58,4 @@ The optional [MTProto](https://github.com/Lonami/grammers) backend was not used 
 
 
 
-<ul class="commits"><li><a href="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/commit/efadcfd7f733254fc532b51e2c0f6444726a533a"><code>efadcfd</code></a> Update search.js <span class="cdate">2026-12-14</span></li><li><a href="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/commit/1af9ef6d1193313c7483ea02fba92dc27c0d75ff"><code>1af9ef6</code></a> Fix IIFE closure in search.js <span class="cdate">2026-12-14</span></li><li><a href="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/commit/c00020b9fa028c2c2e6d826030e2854ab2ec9b15"><code>c00020b</code></a> Update tg2zola.toml <span class="cdate">2026-12-14</span></li><li><a href="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/commit/7cdf89fb13ed8166d45537e0e0e840dccd96dd28"><code>7cdf89f</code></a> Update search.js <span class="cdate">2026-12-14</span></li><li title="Removed redundant tg2zola command and adjusted script flow."><a href="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/commit/8d1b2fee6258c153ae41b202418ec4a52936d5d4"><code>8d1b2fe</code></a> Refactor daily workflow to streamline tg2zola usage <span class="cdate">2026-12-14</span></li><li><a href="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/commit/e74955f24e6f0598e278b0c36b00af001cdb50b0"><code>e74955f</code></a> Update daily.yml <span class="cdate">2026-12-14</span></li><li><a href="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/commit/eda99fb19521a71731cd9430d8ea3e2aa25cb135"><code>eda99fb</code></a> Update daily.yml <span class="cdate">2026-12-14</span></li><li><a href="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/commit/801c325b7dc7928160baad3763293cef0a5cf204"><code>801c325</code></a> Update daily.yml <span class="cdate">2026-12-14</span></li><li><a href="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/commit/6f075752e07e24abe36b144f96b95a59df4279ec"><code>6f07575</code></a> Update daily.yml <span class="cdate">2026-12-14</span></li><li><a href="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/commit/89ff361d355a88f716bcde480672b446fd5d0bf4"><code>89ff361</code></a> Update daily.yml <span class="cdate">2026-12-14</span></li></ul>
+<ul class="commits"><li><a href="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/commit/6a4dc94e79b3a05ad1d5e666acd2122353208aa0"><code>6a4dc94</code></a> Update search.js <span class="cdate">2026-12-14</span></li><li><a href="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/commit/efadcfd7f733254fc532b51e2c0f6444726a533a"><code>efadcfd</code></a> Update search.js <span class="cdate">2026-12-14</span></li><li><a href="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/commit/1af9ef6d1193313c7483ea02fba92dc27c0d75ff"><code>1af9ef6</code></a> Fix IIFE closure in search.js <span class="cdate">2026-12-14</span></li><li><a href="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/commit/c00020b9fa028c2c2e6d826030e2854ab2ec9b15"><code>c00020b</code></a> Update tg2zola.toml <span class="cdate">2026-12-14</span></li><li><a href="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/commit/7cdf89fb13ed8166d45537e0e0e840dccd96dd28"><code>7cdf89f</code></a> Update search.js <span class="cdate">2026-12-14</span></li><li title="Removed redundant tg2zola command and adjusted script flow."><a href="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/commit/8d1b2fee6258c153ae41b202418ec4a52936d5d4"><code>8d1b2fe</code></a> Refactor daily workflow to streamline tg2zola usage <span class="cdate">2026-12-14</span></li><li><a href="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/commit/e74955f24e6f0598e278b0c36b00af001cdb50b0"><code>e74955f</code></a> Update daily.yml <span class="cdate">2026-12-14</span></li><li><a href="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/commit/eda99fb19521a71731cd9430d8ea3e2aa25cb135"><code>eda99fb</code></a> Update daily.yml <span class="cdate">2026-12-14</span></li><li><a href="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/commit/801c325b7dc7928160baad3763293cef0a5cf204"><code>801c325</code></a> Update daily.yml <span class="cdate">2026-12-14</span></li><li><a href="https://github.com/vitaly-zdanevich/telegram_channel_to_static_website/commit/6f075752e07e24abe36b144f96b95a59df4279ec"><code>6f07575</code></a> Update daily.yml <span class="cdate">2026-12-14</span></li></ul>

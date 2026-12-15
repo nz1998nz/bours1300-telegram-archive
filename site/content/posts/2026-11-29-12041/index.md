@@ -16,7 +16,7 @@ next_body = "// 1️⃣ رشد با حجم مشکوک (تأییدشده)\nvolume
 prev_id = 12039
 prev_title = ""
 prev_body = "true == function () {\nif (![ih] || [ih].length maxPrice) maxPrice = c.PriceMax;\nif (c.PriceMin 0) minPrice = c.PriceMin;\nvar b = Math.abs(c.PDrCotVal - c.PriceYesterday);\nsumBody += b;\ncnt++;\n}\nif (cnt maxRangePct) return false;\nvar todayBody = Math.abs((pl) - (pf));\nvar avgBody = cnt 0 ? (sumBody / cnt) : 0;\nvar isBullish = (pl) (pf) && (plp) = 1.2;\nvar isSpikeBody = (todayBody = avgBody 1.2);\nvar isBreakout = (pl) = maxPrice || (pmax) maxPrice;\nvar upperShadow = (pmax) - (pl);\nvar isSmallUpperShadow = (todayBody 0 && upperShadow 0) {\nsumVol += [ih][j].QTotTran5J;\nvCnt++;\n}\n}\nvar avgVol20 = vCnt 0 ? (sumVol / vCnt) : 0;\nvar isVolumeUp = vCnt = 5 && ((tvol) = volMultiplier avgVol20);\n(cfield0) = Math.round(rangeSpread 10) / 10;\n(cfield1) = Math.round(maxPrice);\n(cfield2) = Math.round((tvol) / (avgVol20 0 ? avgVol20 : 1) 10) / 10;\n(cfield3) = Math.round(todayBody / (avgBody 0 ? avgBody : 1) 10) / 10;\n(cfield4) = Math.round(rangeSpread 100) / 100;\nreturn isBullish && isSpikeBody &&…"
-views = 72
+views = 73
 ids = [12041, 12042, 12043, 12044, 12045, 12046, 12047, 12048, 12049, 12050, 12051, 12052, 12053]
 +++
 
