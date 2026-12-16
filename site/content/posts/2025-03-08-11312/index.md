@@ -8,6 +8,7 @@ days = ["2025-03-08"]
 tags = ["خودرو"]
 
 [extra]
+discussions_html = "<section class='discussions' aria-labelledby='comments-heading-11312'><h2 id='comments-heading-11312'>Comments (1)</h2><ol class='discussion-comments'><li id='comment-1674304263-147649'><div class='comment-meta'><span class='comment-author'>Ehsan :/</span> · <a href='https://t.me/Bours1300/11312?comment=147649'><time datetime='2025-03-08T07:28:47+00:00'>2025-03-08 07:28 +00:00</time></a></div><div class='comment-body'>سلام عالی👍</div></li></ol><p><a href='https://t.me/Bours1300/11312?comment=0'>Reply on Telegram</a></p></section>"
 id = 11312
 day = "2025-03-08"
 tg_url = "https://t.me/Bours1300/11312"

@@ -16,7 +16,7 @@ next_body = "true == function() {\nvar min5 = 999999999, min10 = 999999999, min1
 prev_id = 12087
 prev_title = ""
 prev_body = "true==function()\n{\nif([ih][0].PClosing!=(pc) && [ih][0].ZTotTran!=(tno) && [ih][0].QTotCap!=(tval)){\nvar len=[ih].length;\nif(typeof [ih][0].fixed =='undefined'){\nfor(var i=len;i&gt;0;i--){\nif(typeof [ih][i] =='undefined'){\n[ih][i]={};\n}\n[ih][i].PriceFirst=[ih][i-1].PriceFirst;\n[ih][i].PClosing=[ih][i-1].PClosing;\n[ih][i].PDrCotVal=[ih][i-1].PDrCotVal;\n[ih][i].ZTotTran=[ih][i-1].PriceFirst;\n[ih][i].QTotTran5J=[ih][i-1].QTotTran5J;\n[ih][i].QTotCap=[ih][i-1].QTotCap;\n[ih][i].PriceChange=[ih][i-1].PriceChange;\n[ih][i].PriceMin=[ih][i-1].PriceMin;\n[ih][i].PriceMax=[ih][i-1].PriceMax;\n[ih][i].PriceYesterday=[ih][i-1].PriceYesterday;\n}\n[ih][0].fixed=1;\n}\n[ih][0].PriceFirst=(pf);\n[ih][0].PClosing=(pc);\n[ih][0].PDrCotVal=(pl);\n[ih][0].ZTotTran=(tno);\n[ih][0].QTotTran5J=(tvol);\n[ih][0].QTotCap=(tval);\n[ih][0].PriceChange=(pcc);\n[ih][0].PriceMin=(pmin);\n[ih][0].PriceMax=(pmax);\n[ih][0].PriceYesterday=(py);\n}\nfunction sma (start,day){\nvar sum=0;\nfor (var i=start;i&lt;start+day;i++)\n{\nsum +=…"
-views = 52
+views = 55
 ids = [12089, 12090]
 +++
 

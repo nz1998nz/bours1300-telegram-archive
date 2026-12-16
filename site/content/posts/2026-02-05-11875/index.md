@@ -18,7 +18,7 @@ prev_body = "ترامپ: نیروی فوق‌العاده‌ای به سمت ا�
 views = 238
 forwarded_from = "فارکس اکسپرس کاریزما"
 forwarded_from_url = "https://t.me/sabztred_888/86863"
-forwarded_from_title = "فعالیت زیرنظر شرکت #حقوقی کاریزما تحلیل با شماره ثبت 5838 ■با شناسه ملی 1401234359 ■شرکت مشاوره سرمایه گذاری کاریزما تحلیل... @FXSupport_Dr60 @FXSupport_Dr60 · 1 932 subscribers"
+forwarded_from_title = "فعالیت زیرنظر شرکت #حقوقی کاریزما تحلیل با شماره ثبت 5838 ■با شناسه ملی 1401234359 ■شرکت مشاوره سرمایه گذاری کاریزما تحلیل... @FXSupport_Dr60 @FXSupport_Dr60 · 1 928 subscribers"
 ids = [11875]
 +++
 

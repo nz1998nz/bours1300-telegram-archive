@@ -18,7 +18,7 @@ prev_body = "برخی از نمادهای دارای فروش گروهی\n#اه�
 views = 96
 forwarded_from = "فارکس اکسپرس کاریزما"
 forwarded_from_url = "https://t.me/sabztred_888/92944"
-forwarded_from_title = "فعالیت زیرنظر شرکت #حقوقی کاریزما تحلیل با شماره ثبت 5838 ■با شناسه ملی 1401234359 ■شرکت مشاوره سرمایه گذاری کاریزما تحلیل... @FXSupport_Dr60 @FXSupport_Dr60 · 1 932 subscribers"
+forwarded_from_title = "فعالیت زیرنظر شرکت #حقوقی کاریزما تحلیل با شماره ثبت 5838 ■با شناسه ملی 1401234359 ■شرکت مشاوره سرمایه گذاری کاریزما تحلیل... @FXSupport_Dr60 @FXSupport_Dr60 · 1 928 subscribers"
 ids = [12011]
 +++
 
