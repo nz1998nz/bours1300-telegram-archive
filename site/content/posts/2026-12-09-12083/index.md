@@ -17,7 +17,7 @@ next_body = "سلام ... لطفا فیلتر رو اصلاح کنید ... تش�
 prev_id = 12081
 prev_title = ""
 prev_body = "// اجرای در الگوسهام: algosaham.ir\ntrue == function () {\nvar clients = [ic];\nif (!clients) clients = [];\nfunction getRatio(buyVol, buyCnt, sellVol, sellCnt) {\nif (buyVol == null || buyCnt == null || sellVol == null || sellCnt == null)\nreturn null;\nbuyVol = Number(buyVol);\nbuyCnt = Number(buyCnt);\nsellVol = Number(sellVol);\nsellCnt = Number(sellCnt);\nif (!isFinite(buyVol) || !isFinite(buyCnt) || !isFinite(sellVol) || !isFinite(sellCnt))\nreturn null;\nif (buyCnt 0 ? buy / sell : null;\n}\nvar today = getRatio(\n(ct).BuyIVolume,\n(ct).BuyCountI,\n(ct).SellIVolume,\n(ct).SellCountI\n);\nif (today === null || today 0) {\nsum += r;\ncount++;\nif (r maxRatio)\nmaxRatio = r;\n}\n}\nif (count = 1;\nvar alpha = (0.14 + 0.56 Math.min(1, Math.abs(num) / maxCell)).toFixed(2);\nvar bg = isStrong\n? \"rgba(46,158,100,\" + alpha + \")\"\n: \"rgba(196,83,99,\" + alpha + \")\";\nreturn ' ' + num.toFixed(2) + ' ';\n}\n(cfield0) = formatCell(today);\n(cfield1) = maxRatio 0 ? parseFloat((today / maxRatio).toFixed(2)) + \"x\" :…"
-views = 146
+views = 148
 ids = [12083]
 +++
 

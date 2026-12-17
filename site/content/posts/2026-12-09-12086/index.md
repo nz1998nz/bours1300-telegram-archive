@@ -16,7 +16,7 @@ next_body = "true==function()\n{\nif([ih][0].PClosing!=(pc) && [ih][0].ZTotTran!
 prev_id = 12084
 prev_title = ""
 prev_body = "سلام ... لطفا فیلتر رو اصلاح کنید ... تشکر\ntrue == function() { if ((tvol) &lt;= 0 (ct).BuyCountI &lt;= 0 (ct).SellCountI &lt;= 0) return false; var sum = 0; var days = 0; for (var i = 0; i &lt; 30; i++) { if ([ih][i] && [ih][i].QTotTran5J &gt; 0) { sum += [ih][i].QTotTran5J; days++; } } if (days &lt; 15) return false; var avg = sum / days; var buyPower = (ct).BuyIVolume / (ct).BuyCountI; var sellPower = (ct).SellIVolume / (ct).SellCountI; var money = (ct).BuyIVolume - (ct).SellIVolume; return ( (tvol) &gt; 1.5 avg\n&&\nbuyPower &gt;= 1.5 sellPower\n&&\nmoney &gt; 0\n&&\n(pl) &gt; (pc)\n&&\n(pl) &lt; (tmax) ); }();"
-views = 517
+views = 522
 ids = [12086]
 +++
 

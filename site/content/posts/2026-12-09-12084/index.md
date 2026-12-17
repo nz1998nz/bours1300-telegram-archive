@@ -17,7 +17,7 @@ next_body = "تشخیص تقاضا قبل از صف خرید شدن 👆🏻👆
 prev_id = 12083
 prev_title = ""
 prev_body = "true == function() {\nif (![ih] || [ih].length 0.05) return false;\nvar buyPower = ((ct).BuyIVolume / (ct).BuyCountI) /\n((ct).SellIVolume / (ct).SellCountI);\nif (buyPower < 1.5) return false;\nif ((ct).BuyIVolume <= (ct).SellIVolume) return false;\nif ((pl) <= (pc)) return false;\nif ([ih][0].QTotTran5J <= 0) return false;\nif ((tvol) < 1.2 ([ih][0].QTotTran5J / 5)) return false;\n(cfield0) = \"فاصله از کف: \" + (distance 100).toFixed(2) + \"%\";\n(cfield1) = \"قدرت خریدار: \" + buyPower.toFixed(2);\n(cfield2) = \"ورود پول حقیقی\";\nreturn true;\n}();\n#فیلتر شناسایی سهم‌های نزدیک #کف ۲۲ روزه و دارای نشانه‌های برگشت #صعودی فیلتر شکار #پولهوشمند در #کف حمایتی ۲۲ روزه #حمایت"
-views = 536
+views = 544
 ids = [12084, 12085]
 +++
 

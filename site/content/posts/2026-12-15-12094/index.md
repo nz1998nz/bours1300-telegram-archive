@@ -14,7 +14,7 @@ og_image = "02.jpg"
 prev_id = 12091
 prev_title = ""
 prev_body = "true == function() {\nvar min5 = 999999999, min10 = 999999999, min15 = 999999999, min20 = 999999999;\nvar min22 = 999999999, min44 = 999999999, min60 = 999999999;\nfor (var i = 0; i &lt; 60; i++) {\nif (typeof [ih][i] !== \"undefined\" && [ih][i].PriceMin &gt; 0) {\nvar pmin = [ih][i].PriceMin;\nif (i &lt; 5 && pmin &lt; min5) min5 = pmin;\nif (i &lt; 10 && pmin &lt; min10) min10 = pmin;\nif (i &lt; 15 && pmin &lt; min15) min15 = pmin;\nif (i &lt; 20 && pmin &lt; min20) min20 = pmin;\nif (i &lt; 22 && pmin &lt; min22) min22 = pmin;\nif (i &lt; 44 && pmin &lt; min44) min44 = pmin;\nif (pmin &lt; min60) min60 = pmin;\n}\n}\nif (min5 === 999999999 min10 === 999999999 min15 === 999999999 min20 === 999999999\nmin22 === 999999999 min44 === 999999999 min60 === 999999999) return false;\nvar near5 = ((pl) - min5) / min5 &lt; 0.03;\nvar near10 = ((pl) - min10) / min10 &lt; 0.03;\nvar near15 = ((pl) - min15) / min15 &lt; 0.03;\nvar near20 = ((pl) - min20) / min20 &lt; 0.03;\nvar near22 = ((pl) - min22) / min22 &lt;…"
-views = 54
+views = 62
 ids = [12094, 12095, 12096]
 +++
 
