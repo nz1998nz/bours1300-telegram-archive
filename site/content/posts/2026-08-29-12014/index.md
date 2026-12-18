@@ -18,7 +18,7 @@ next_body = "روزگار عجیبی‌ست...\nامروز توی بازار د�
 prev_id = 12013
 prev_title = ""
 prev_body = "سرخطی معرفی شد\nدر پلتفرم بله"
-views = 224
+views = 226
 ids = [12014, 12016]
 
 [[extra.related]]

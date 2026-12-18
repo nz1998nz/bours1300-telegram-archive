@@ -17,7 +17,7 @@ next_body = "#فولاد\nدر محدوده بسیار خوبی کف سازی ک
 prev_id = 11351
 prev_title = ""
 prev_body = "#اهرم"
-views = 384
+views = 385
 ids = [11352]
 
 [[extra.related]]

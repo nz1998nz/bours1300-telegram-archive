@@ -16,7 +16,7 @@ next_body = "//خط روند نزولی\nبا قابلیت تنظیم شکست �
 prev_id = 12089
 prev_title = ""
 prev_body = "true==function() {\n// 1. محاسبه میانگین حجم 21 روز گذشته (تقریباً یک ماه)\nvar sumMonth = 0;\nfor(var i = 0; i &lt;= 20; i++) {\nsumMonth += [ih][i].QTotTran5J;\n}\nvar avgMonth = sumMonth / 21;\n// 2. خشک شدن: میانگین حجم 6 روز اخیر کمتر از 50% میانگین ماهانه\nvar sum6 = 0;\nfor(var j = 0; j &lt;= 5; j++) {\nsum6 += [ih][j].QTotTran5J;\n}\nvar avg6 = sum6 / 6;\nvar IsDry = avg6 &lt; 0.5 avgMonth;\n// 3. ورود سرمایه امروز: سرانه خرید حقیقی &gt; 2 برابر سرانه فروش حقیقی\nvar Power = ((ct).BuyIVolume / (ct).BuyCountI) &gt; 2 ((ct).SellIVolume / (ct).SellCountI);\n// 4. حجم خرید حقیقی بیشتر از حجم فروش حقیقی (خالص ورود پول)\nvar MoneyIn = (ct).BuyIVolume &gt; (ct).SellIVolume;\n// 5. حجم امروز افزایش یافته (نسبت به دوره خشک شدن قبلی)\nvar VolSpike = (tvol) &gt; avg6;\n// 6. در صف خرید نباشد (آخرین قیمت به سقف مجاز نرسیده باشد)\nvar NotLimitUp = (pl) != (tmax);\n// 7. شرط جدید: نزدیک کف 20 روزه (حداکثر 3% بالاتر از کمترین قیمت 20 روز اخیر)\nvar NearLow = (pl) &lt;= ([ih][0].PriceMin 1.03);\nif (IsDry && Power &&…"
-views = 78
+views = 98
 ids = [12091, 12092]
 +++
 

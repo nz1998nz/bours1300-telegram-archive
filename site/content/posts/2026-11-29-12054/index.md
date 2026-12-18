@@ -16,7 +16,7 @@ next_body = "هدیه من به شما\nفیلتر کد به کد\n➰〰〰〰�
 prev_id = 12041
 prev_title = ""
 prev_body = "true == function() {\nvar validDays = [];\nfor (var i = 0; i 0 && [ih][i].PClosing 0) {\nvalidDays.push([ih][i]);\n}\n}\nif (validDays.length validDays.length) return 0;\nvar sum = 0;\nfor (var i = index; i -100 && currentCCI previousCCI && currentCCI 3) return false;\nif (yesterdayRange 3) return false;\nif (beforeRange 3) return false;\n(cfield0) = \"رنج ۳ روزه مثبت\";\n(cfield1) = todayRange.toFixed(1);\n(cfield2) = yesterdayRange.toFixed(1);\n(cfield3) = beforeRange.toFixed(1);\nreturn true;\n})()\n//درخواستی\ntrue == (function () {\nif (typeof [ih] == 'undefined') return false;\nif ([ih].length 3) return false;\nif (yesterdayRange 3) return false;\nif (beforeRange 3) return false;\n(cfield0) = \"رنج ۳ روزه منفی \";\n(cfield1) = todayRange;\n(cfield2) = yesterdayRange;\n(cfield3) = beforeRange;\nreturn true;\n})()\n//درخواستی\n//درخواستی\n// ===== تنظیمات =====\nvar maxExpireDate = \"05/05/31\"; // آخرین سررسید مجاز\nvar minDistance = -500; // حداقل فاصله از قیمت اعمال\nvar maxDistance = 500; // حداکثر فاصله از قیمت…"
-views = 180
+views = 183
 ids = [12054, 12055, 12056, 12057, 12058, 12059, 12060, 12061, 12062, 12063, 12064, 12065]
 +++
 
