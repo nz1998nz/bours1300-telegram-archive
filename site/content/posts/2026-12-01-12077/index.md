@@ -17,7 +17,7 @@ next_body = "#FVG"
 prev_id = 12075
 prev_title = ""
 prev_body = "((qd1)(pd1)+(qd2)(pd2)+(qd3)(pd3)+parseInt(row.qd4) parseInt(row.pd4)+\nparseInt(row.qd5) parseInt(row.pd5))\n&gt;8((qo1)(po1)+(qo2)(po2)+(qo3)(po3)+parseInt(row.qo4) parseInt(row.po4)+\nparseInt(row.qo5) parseInt(row.po5)) &&\n(pl)&gt;(py) && (pl)!=(tmax) && (tno)&gt;2000\n((pl)&gt;1.01(pf) && (tno)&gt;10 && (pf)&gt;1.01(py) && !((l18)).match('[0-9]') && (cs) != 68)\nفیلتر ساده روند صعودی"
-views = 198
+views = 199
 ids = [12077]
 +++
 

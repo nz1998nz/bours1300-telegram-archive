@@ -16,7 +16,7 @@ next_body = "// اجرای در الگوسهام: algosaham.ir\ntrue == function
 prev_id = 12079
 prev_title = ""
 prev_body = "(function () {\nif (![ih] || [ih].length 0 && [ih][i].PClosing 0)\nvd.push([ih][i]);\n}\nif (vd.length m) m = vd[idx].PriceMax;\n}\nreturn m;\n}\nfunction gMin(st, p) {\nvar m = 1e9;\nvar ap = Math.min(p, vd.length - st - shift);\nfor (var i = 0; i kijun && tenkanPrev <= kijunPrev;\n})();\n//درخواستی من یه فیلتر ایچی میخوام فقط کراس کیجونسن و تنکانسن داشته باشه ."
-views = 154
+views = 155
 ids = [12080]
 +++
 

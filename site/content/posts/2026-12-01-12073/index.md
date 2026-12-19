@@ -16,7 +16,7 @@ next_body = "((qd1)(pd1)+(qd2)(pd2)+(qd3)(pd3)+parseInt(row.qd4) parseInt(row.pd
 prev_id = 12067
 prev_title = ""
 prev_body = "هدیه من به شما\nفیلتر کد به کد\n➰〰〰〰〰"
-views = 164
+views = 167
 ids = [12073, 12074]
 +++
 

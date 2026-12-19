@@ -16,7 +16,7 @@ next_body = "true==function() {\n// 1. محاسبه میانگین حجم 21 ر�
 prev_id = 12086
 prev_title = ""
 prev_body = "تشخیص تقاضا قبل از صف خرید شدن 👆🏻👆🏻"
-views = 83
+views = 88
 ids = [12087, 12088]
 +++
 
