@@ -16,7 +16,7 @@ next_body = "true == function() {\ntry {\nif (typeof [ih] === 'undefined' || [ih
 prev_id = 12098
 prev_title = ""
 prev_body = "// ===== CONFIG =====\nvar LOOKBACK = 20;\nvar RESISTLOOKBACK = 20; // سقف ۲۰ روز اخیر\nvar BREAKOUTTOL = 0.005; // ۰.۵٪ بالاتر از مقاومت\nvar BREAKOUTVOL = 1.5; // حجم ≥ ۱.۵ برابر میانگین\nvar SMATOL = 1.005; // قیمت ≥ SMA20 × 1.005\nvar SLOPEMIN = 0.3; // شیب SMA20 ≥ ۰.۳٪\nvar NEGLOOKBACK = 10; // ۱۰ روز اخیر\nvar NEGVOLMULT = 1.5; // حجم ۱.۵ برابر میانگین\nvar NEGMINDAYS = 2; // حداقل ۲ روز منفی با حجم بالا\ntrue == function () {\nif (![ih] || [ih].length 0) { sumVol20 += dVol; validDays++; }\nif (dClose 0) { sumClose20 += dClose; validClose++; }\nif (i = 1 && i maxResist) {\nmaxResist = dHigh;\n}\nif (i = 5 && i 0) {\nsumClosePast += dClose;\nvalidClosePast++;\n}\n}\nif (validDays 0) &&\n(lastPrice maxResist (1 + BREAKOUTTOL)) &&\n(volRatio = BREAKOUTVOL);\nvar smaSlopePct = 0;\nif (validClosePast = 10 && sma20 0) {\nvar smaPast = sumClosePast / validClosePast;\nif (smaPast 0) {\nsmaSlopePct = ((sma20 - smaPast) / smaPast) 100;\n}\n}\nvar trendBreak =\n(lastPrice sma20 SMATOL) &&\n(smaSlopePct = SLOPEMIN)…"
-views = 51
+views = 64
 ids = [12099]
 +++
 
