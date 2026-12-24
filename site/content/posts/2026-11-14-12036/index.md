@@ -18,7 +18,7 @@ next_body = "وضعیت بازار #بورس\nامروز بازار شرایط �
 prev_id = 12035
 prev_title = ""
 prev_body = ""
-views = 234
+views = 237
 ids = [12036]
 
 [[extra.related]]
