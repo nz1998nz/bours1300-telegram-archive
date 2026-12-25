@@ -13,7 +13,7 @@ tg_url = "https://t.me/Bours1300/12108"
 prev_id = 12107
 prev_title = ""
 prev_body = "true == function() {\n// =====================================\n// پارامترهای قابل تنظیم\n// =====================================\nvar supportDistance = 0.02; // فاصله حمایت: ۲ درصد\n// =====================================\n// ۱) قدرت خریداران حقیقی\n// =====================================\nvar buyersStronger =\n(ct).BuyCountI &gt; 0 &&\n(ct).SellCountI &gt; 0 &&\n((ct).BuyIVolume / (ct).BuyCountI) &gt;\n((ct).SellIVolume / (ct).SellCountI);\n// =====================================\n// ۲) برتری حجم خرید حقیقی\n// =====================================\nvar buyDominatesSell =\n(ct).BuyIVolume &gt; (ct).SellIVolume;\n// =====================================\n// ۳) حجم معاملات\n// =====================================\nvar volumeOK = (tvol) &gt; (2 / 3) [is5];\n// =====================================\n// ۴) قدرت کندل صعودی\n// =====================================\nvar gapFromLow = (pf) &gt; 1.015 (pmin);\nvar bodyStrength = (pl) &gt; 1.015 (pf);\nvar strongBull = gapFromLow && bodyStrength;\n//…"
-views = 69
+views = 76
 ids = [12108]
 +++
 
