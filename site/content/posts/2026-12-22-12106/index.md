@@ -16,7 +16,7 @@ next_body = "true == function() {\n// =====================================\n// 
 prev_id = 12104
 prev_title = ""
 prev_body = "true == function() {\n// ─── ۱) قدرت خریداران در برابر فروشندگان (میانگین حجم هر معامله‌گر) ───\nvar avgBuyPerTrader = (ct).BuyIVolume / (ct).BuyCountI;\nvar avgSellPerTrader = (ct).SellIVolume / (ct).SellCountI;\nvar buyersStronger = avgBuyPerTrader &gt; avgSellPerTrader;\n// ─── ۲) حجم کل خرید در برابر فروش ───\nvar buyDominatesSell = (ct).BuyIVolume &gt; (ct).SellIVolume;\n// ─── ۳) حجم امروز بیش از دو‌سوم میانگین حجم سه ماهه ───\nvar volumeOK = (tvol) &gt; (2 / 3) [is5];\n// ─── ۴) رشد قیمتی قوی (حداقل ۱.۵٪ در هر پله) ───\nvar gapFromLow = (pf) &gt; 1.015 (pmin); // قیمت باز شدن ≥ ۱.۵٪ بالاتر از کف روز\nvar bodyStrength = (pl) &gt; 1.015 (pf); // قیمت پایانی ≥ ۱.۵٪ بالاتر از باز شدن\nvar strongBull = gapFromLow && bodyStrength;\n// ─── نتیجه نهایی ───\nreturn buyersStronger && buyDominatesSell && volumeOK && strongBull;\n}()"
-views = 61
+views = 73
 ids = [12106]
 +++
 
