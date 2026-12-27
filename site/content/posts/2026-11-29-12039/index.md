@@ -17,7 +17,7 @@ next_body = "true == function() {\nvar validDays = [];\nfor (var i = 0; i 0 && [
 prev_id = 12038
 prev_title = ""
 prev_body = "Channel name was changed to «📊فیلترهای بورسی🧾»"
-views = 112
+views = 113
 ids = [12039, 12040]
 +++
 

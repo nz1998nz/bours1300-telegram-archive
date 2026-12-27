@@ -18,7 +18,7 @@ next_body = "✅ #شاخصکل در آستانه بازپس‌گیری سطح 5 
 prev_id = 11991
 prev_title = ""
 prev_body = "#دسانکو مثبت ❤️"
-views = 85
+views = 86
 forwarded_from = "پلاس VIP بورس ایران"
 ids = [11992]
 

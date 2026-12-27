@@ -17,7 +17,7 @@ next_body = "📊فیلترهای بورسی🧾 pinned ««مشاوره سرم�
 prev_id = 11880
 prev_title = ""
 prev_body = ""
-views = 257
+views = 258
 ids = [11882]
 +++
 

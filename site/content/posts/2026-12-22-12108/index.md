@@ -10,10 +10,13 @@ days = ["2026-12-22"]
 id = 12108
 day = "2026-12-22"
 tg_url = "https://t.me/Bours1300/12108"
+next_id = 12109
+next_title = ""
+next_body = "true == function() {\ntry {\nif (![ih] || [ih].length high5) high5 = h;\n}\nif (high5 = (tmax)) return false;\nif ((tval) < 10000000000) return false;\nreturn true;\n} catch (e) {\nreturn false;\n}\n}()\n//درخواستی شکست مقاومت با حجم مشکوک و قدرت خریدار\nمناسب شکار موج صعودی\nBreakout\nشرایط:\n- قیمت پایانی بالاتر از سقف ۵ روز گذشته باشد.\n- حجم معاملات حداقل ۲ برابر میانگین ۱۰ روز گذشته باشد.\n- قیمت پایانی مثبت باشد.\n- قدرت خریدار حقیقی بیشتر از فروشنده باشد.\n- قیمت در محدوده صف خرید قفل نشده باشد.\n- ارزش معاملات بالا باشد."
 prev_id = 12107
 prev_title = ""
 prev_body = "true == function() {\n// =====================================\n// پارامترهای قابل تنظیم\n// =====================================\nvar supportDistance = 0.02; // فاصله حمایت: ۲ درصد\n// =====================================\n// ۱) قدرت خریداران حقیقی\n// =====================================\nvar buyersStronger =\n(ct).BuyCountI &gt; 0 &&\n(ct).SellCountI &gt; 0 &&\n((ct).BuyIVolume / (ct).BuyCountI) &gt;\n((ct).SellIVolume / (ct).SellCountI);\n// =====================================\n// ۲) برتری حجم خرید حقیقی\n// =====================================\nvar buyDominatesSell =\n(ct).BuyIVolume &gt; (ct).SellIVolume;\n// =====================================\n// ۳) حجم معاملات\n// =====================================\nvar volumeOK = (tvol) &gt; (2 / 3) [is5];\n// =====================================\n// ۴) قدرت کندل صعودی\n// =====================================\nvar gapFromLow = (pf) &gt; 1.015 (pmin);\nvar bodyStrength = (pl) &gt; 1.015 (pf);\nvar strongBull = gapFromLow && bodyStrength;\n//…"
-views = 87
+views = 131
 ids = [12108]
 +++
 

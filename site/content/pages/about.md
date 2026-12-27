@@ -33,7 +33,7 @@ By kind:
 
 Largest files:
 
-- 57.9 KB — calendar.md
+- 58.0 KB — calendar.md
 - [25.5 KB — index.md](@/posts/2026-11-29-12054/index.md "// 1️⃣ رشد با حجم مشکوک (تأییدشده) volumecondition = (tvol) &gt; 2 [is5] // حجم معاملات &gt; 2x میانگین حجم 3 ماه // 2️⃣ شکست مقاومت کوتاه‌مدت resistance = Math.max([ih][0].PriceMax, [ih][1].PriceMax, [ih][2].PriceMax, [ih][3].PriceMax, [ih][4].PriceMax) breakoutcondition = (pmax) &gt; resistance //…")
 - [25.0 KB — index.md](@/posts/2026-11-29-12041/index.md "true == function() { var validDays = []; for (var i = 0; i 0 && [ih][i].PClosing 0) { validDays.push([ih][i]); } } if (validDays.length validDays.length) return 0; var sum = 0; for (var i = index; i -100 && currentCCI previousCCI && currentCCI 3) return false; if (yesterdayRange 3) return false; if …")
 - 17.4 KB — elasticlunr.min.js
@@ -44,9 +44,9 @@ Largest files:
 - [10.6 KB — index.md](@/posts/2025-06-28-11617/index.md "🔈 رصد عملکرد شرکت‌های بورسی منتخب (خرداد)📊 ✅ #غدام | خوراک دام پارس 🗣 مبلغ فروش: ۲۴۰,۳۳۵ میلیون ریال 🗣 نسبت به مدت مشابه سال قبل: رشد ۱۳۶٪ 🔗 عملکرد ۶ ماهه: 🗣 مبلغ فروش: ۱,۱۹۴,۰۱۵ میلیون ریال 🗣 نسبت به مدت مشابه سال قبل: رشد ۴۰٪ ✅ #غفارس | شیر پاستوریزه پگاه فارس 🗣 مبلغ فروش: ۳,۸۱۸,۵۵۲ میلیون ریال 🗣 …")
 - [10.0 KB — index.md](@/posts/2025-11-09-11827/index.md "📊 روند سهام گروه غذایی #غکورش حمایت 480، مقاومت 530 #وبشهر حمایت 580، مقاومت 650 #غصینو حمایت 920، مقاومت 1000 #غبشهر حمایت 290، مقاومت 330 #غپینو حمایت 520، مقاومت 600 #غزر حمایت 220، مقاومت 250 #عالیس حمایت 470، مقاومت 550 #خودکفا حمایت 630، مقاومت 700 #غگل حمایت 340، مقاومت 400 #غمهرا حمایت 1200،…")
 
-Generated in **1m 14s**.
+Generated in **1m 15s**.
 
-Last updated **2026-12-26 13:42 UTC** · [build log](https://github.com/nz1998nz/bours1300-telegram-archive/actions/runs/51955708497)
+Last updated **2026-12-27 13:44 UTC** · [build log](https://github.com/nz1998nz/bours1300-telegram-archive/actions/runs/52117235742)
 
 
 

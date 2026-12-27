@@ -17,7 +17,7 @@ next_body = ""
 prev_id = 11790
 prev_title = ""
 prev_body = "#ونیرو صف دوم و قدرتمند"
-views = 327
+views = 328
 ids = [11791]
 +++
 

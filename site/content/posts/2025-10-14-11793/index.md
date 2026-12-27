@@ -17,7 +17,7 @@ next_body = "📊 گزارش #رصد‌بازار از تغییرات سهامد
 prev_id = 11792
 prev_title = ""
 prev_body = ""
-views = 305
+views = 306
 ids = [11793]
 
 [[extra.related]]
