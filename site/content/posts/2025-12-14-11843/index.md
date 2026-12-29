@@ -18,7 +18,7 @@ next_body = "#بازار\nبازارهای داخلی دچار تلاطم و آ�
 prev_id = 11839
 prev_title = ""
 prev_body = "#ونیرو صف خرید بعدی"
-views = 248
+views = 249
 ids = [11843]
 
 [[extra.related]]

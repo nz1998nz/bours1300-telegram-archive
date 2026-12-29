@@ -18,7 +18,7 @@ next_body = "#دسانکو مثبت ❤️"
 prev_id = 11988
 prev_title = ""
 prev_body = "#دسانکو بازم همون همیشگی ❤️✅\nهر جا تمایل داشتید برای خروج مختار هستید 🌹"
-views = 87
+views = 88
 forwarded_from = "پلاس VIP بورس ایران"
 ids = [11990]
 

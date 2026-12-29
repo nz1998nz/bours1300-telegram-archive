@@ -17,7 +17,7 @@ next_body = "#شگستر صف خرید دوم سنگین تر"
 prev_id = 11785
 prev_title = ""
 prev_body = "#شگستر صف خرید"
-views = 303
+views = 304
 ids = [11786]
 +++
 

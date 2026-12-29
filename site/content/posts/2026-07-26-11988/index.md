@@ -18,7 +18,7 @@ next_body = "#لازما همون همیشگی ❤️✅"
 prev_id = 11987
 prev_title = ""
 prev_body = "#چکاوه مثبت"
-views = 110
+views = 111
 forwarded_from = "پلاس VIP بورس ایران"
 ids = [11988, 11989]
 

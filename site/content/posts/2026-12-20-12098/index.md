@@ -16,7 +16,7 @@ next_body = "//درخواستی البته با کمی تغییر ، تنظیم�
 prev_id = 12097
 prev_title = ""
 prev_body = "true == function() {\ntry {\nvar arr = [ih];\nif (!arr || arr.length 0) {\nsumVol += arr[i].QTotTran5J;\ncnt++;\n}\n}\nif (cnt < 5) return false;\nvar avgVol = sumVol / cnt;\nif (avgVol <= 0) return false;\nvar volRatio = (tvol) / avgVol;\nif (volRatio < 2) return false;\n(cfield0) = volRatio.toFixed(2) + \"x\";\nreturn true;\n} catch(e) {\nreturn false;\n}\n}()\n//درخواستی سهامی که الآن صف فروش هستند و حجم معاملات بیشتر از دو برابر میانگین ماه"
-views = 99
+views = 116
 ids = [12098]
 +++
 
