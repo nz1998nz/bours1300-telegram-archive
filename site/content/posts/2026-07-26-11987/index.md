@@ -17,7 +17,7 @@ next_body = "#دسانکو بازم همون همیشگی ❤️✅\nهر جا �
 prev_id = 11986
 prev_title = ""
 prev_body = "#لازما همون همیشگی ❤️✅"
-views = 109
+views = 110
 forwarded_from = "پلاس VIP بورس ایران"
 ids = [11987]
 

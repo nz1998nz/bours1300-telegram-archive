@@ -16,7 +16,7 @@ next_body = "✅ #کرماشا خوب بود و بهار 53 تومان ساخت�
 prev_id = 11976
 prev_title = ""
 prev_body = "#بنو"
-views = 159
+views = 160
 ids = [11977]
 +++
 

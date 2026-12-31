@@ -17,7 +17,7 @@ next_body = "Long or Buy-Sell👇🏻👇🏻👇🏻\nآزمون نظرسنجی
 prev_id = 11979
 prev_title = ""
 prev_body = "#نوری\nتوضیح صوتی👇\n1405/4/28"
-views = 182
+views = 183
 ids = [11980, 11981]
 
 [[extra.related]]

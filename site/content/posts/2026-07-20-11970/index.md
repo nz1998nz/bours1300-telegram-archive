@@ -18,7 +18,7 @@ next_body = "#دوایکس وارد محدوده کم ریسک شده"
 prev_id = 11969
 prev_title = ""
 prev_body = "#سیلور"
-views = 225
+views = 226
 ids = [11970]
 
 [[extra.related]]

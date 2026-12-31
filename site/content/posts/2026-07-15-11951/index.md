@@ -18,7 +18,7 @@ next_body = "#دسانکو جاان بهم همون همیشگی قفل صف �
 prev_id = 11950
 prev_title = ""
 prev_body = "#لازما همچنان صف خرید ❤️✅"
-views = 106
+views = 107
 forwarded_from = "پلاس VIP بورس ایران"
 ids = [11951]
 

@@ -18,7 +18,7 @@ next_body = "#وغدیر\nدر یک تحلیل خیلی ساده هشدار ری
 prev_id = 11968
 prev_title = ""
 prev_body = "#قصفها"
-views = 217
+views = 218
 ids = [11969]
 +++
 

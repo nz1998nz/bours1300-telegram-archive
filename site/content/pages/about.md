@@ -14,7 +14,7 @@ template = "page.html"
 
 <https://t.me/Bours1400>
 
-**729** subscribers · **4.35K** images · **99** videos · **49** files · **444** links · **6** audios
+**728** subscribers · **4.35K** images · **99** videos · **49** files · **444** links · **6** audios
 
 🎧 Podcast: [audio](https://nz1998nz.github.io/bours1300-telegram-archive/podcast.xml) · [video](https://nz1998nz.github.io/bours1300-telegram-archive/video-podcast.xml)
 
@@ -44,9 +44,9 @@ Largest files:
 - [10.6 KB — index.md](@/posts/2025-06-28-11617/index.md "🔈 رصد عملکرد شرکت‌های بورسی منتخب (خرداد)📊 ✅ #غدام | خوراک دام پارس 🗣 مبلغ فروش: ۲۴۰,۳۳۵ میلیون ریال 🗣 نسبت به مدت مشابه سال قبل: رشد ۱۳۶٪ 🔗 عملکرد ۶ ماهه: 🗣 مبلغ فروش: ۱,۱۹۴,۰۱۵ میلیون ریال 🗣 نسبت به مدت مشابه سال قبل: رشد ۴۰٪ ✅ #غفارس | شیر پاستوریزه پگاه فارس 🗣 مبلغ فروش: ۳,۸۱۸,۵۵۲ میلیون ریال 🗣 …")
 - [10.0 KB — index.md](@/posts/2025-11-09-11827/index.md "📊 روند سهام گروه غذایی #غکورش حمایت 480، مقاومت 530 #وبشهر حمایت 580، مقاومت 650 #غصینو حمایت 920، مقاومت 1000 #غبشهر حمایت 290، مقاومت 330 #غپینو حمایت 520، مقاومت 600 #غزر حمایت 220، مقاومت 250 #عالیس حمایت 470، مقاومت 550 #خودکفا حمایت 630، مقاومت 700 #غگل حمایت 340، مقاومت 400 #غمهرا حمایت 1200،…")
 
-Generated in **1m 14s**.
+Generated in **1m 7s**.
 
-Last updated **2026-12-29 13:57 UTC** · [build log](https://github.com/nz1998nz/bours1300-telegram-archive/actions/runs/52535341787)
+Last updated **2026-12-31 13:57 UTC** · [build log](https://github.com/nz1998nz/bours1300-telegram-archive/actions/runs/52976928937)
 
 
 

@@ -17,7 +17,7 @@ next_body = "#کپرور\nبه اولین سطح حمایتی ۱۳۴۰ واکن�
 prev_id = 11941
 prev_title = ""
 prev_body = "میترسم امشب توی تلگرام بخوابم فردا توی بله بیدار بشم 😕\n👇🏻👇🏻\n🆔 شناسه:کانال"
-views = 114
+views = 115
 forwarded_from = "S_panahi"
 ids = [11942]
 

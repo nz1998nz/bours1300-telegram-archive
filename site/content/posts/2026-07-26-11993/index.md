@@ -18,7 +18,7 @@ next_body = "#ددانا ۶ماهه ۱۸۲۶ ریال سود محقق کرده �
 prev_id = 11992
 prev_title = ""
 prev_body = "#چکاوه صف شد ❤️✅"
-views = 235
+views = 236
 ids = [11993, 11994]
 
 [[extra.related]]

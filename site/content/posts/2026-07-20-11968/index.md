@@ -18,7 +18,7 @@ next_body = "#سیلور"
 prev_id = 11967
 prev_title = ""
 prev_body = "#فارس آپدیت\nروند کماکان صعودیه اما کوتاه مدتی اصلاح کاملا مشخصه"
-views = 213
+views = 214
 ids = [11968]
 
 [[extra.related]]

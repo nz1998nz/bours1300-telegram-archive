@@ -18,7 +18,7 @@ next_body = "#نقرین\nمسیر احتمالی"
 prev_id = 11958
 prev_title = ""
 prev_body = "#چافست"
-views = 241
+views = 242
 ids = [11959]
 
 [[extra.related]]

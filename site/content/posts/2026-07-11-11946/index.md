@@ -17,7 +17,7 @@ next_body = "#خساپا\nبه ترند صعودی کوتاه مدتی و است
 prev_id = 11945
 prev_title = ""
 prev_body = "#شسپا"
-views = 122
+views = 123
 forwarded_from = "S_panahi"
 ids = [11946]
 +++

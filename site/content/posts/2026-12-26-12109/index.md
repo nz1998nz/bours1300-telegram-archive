@@ -16,7 +16,7 @@ next_body = "true == function() {\ntry {\n// ===== تنظیمات =====\nvar RAN
 prev_id = 12108
 prev_title = ""
 prev_body = "ادامه فیلتر قبل هستش که نزدیک بودن به حمایت استاتیک و داینامیک را هم بهش اضافه کردم👆"
-views = 103
+views = 138
 ids = [12109]
 +++
 

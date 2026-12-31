@@ -18,7 +18,7 @@ next_body = "#چکاپا"
 prev_id = 11973
 prev_title = ""
 prev_body = "#تاپیکو"
-views = 219
+views = 220
 ids = [11974]
 
 [[extra.related]]
