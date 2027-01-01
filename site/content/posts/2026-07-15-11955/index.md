@@ -17,7 +17,7 @@ next_body = "نقدینگی که بهش نیاز ندارید را به دلار
 prev_id = 11952
 prev_title = ""
 prev_body = "#دسانکو جاان بهم همون همیشگی قفل صف 💸❤️✅"
-views = 117
+views = 118
 forwarded_from = "پلاس VIP بورس ایران"
 ids = [11955]
 +++

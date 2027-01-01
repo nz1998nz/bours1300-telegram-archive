@@ -18,7 +18,7 @@ next_body = "📈 سبد زیر ذره بین | نمک فیروزه\nصندوق 
 prev_id = 11975
 prev_title = ""
 prev_body = "#چکاپا"
-views = 253
+views = 254
 ids = [11976]
 +++
 

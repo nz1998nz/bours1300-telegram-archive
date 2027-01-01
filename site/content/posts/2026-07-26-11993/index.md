@@ -18,7 +18,7 @@ next_body = "#ددانا ۶ماهه ۱۸۲۶ ریال سود محقق کرده �
 prev_id = 11992
 prev_title = ""
 prev_body = "#چکاوه صف شد ❤️✅"
-views = 236
+views = 237
 ids = [11993, 11994]
 
 [[extra.related]]
@@ -49,7 +49,7 @@ date = "2025-11-22"
 
 > ↩ [✅ #شاخصکل در آستانه بازپس‌گیری سطح 5 میلیون واحدی! ▫️ با توجه به تقاضای شکل گرفته در…](@/posts/2026-07-26-11993/index.md)
 
-<div class="tg-poll"><div class="tg-poll-q">شاخص کل ... ؟!</div><div class="tg-poll-kind">Anonymous Poll</div><ol class="tg-poll-opts"><li><div class="tg-poll-row"><span class="tg-poll-txt">در همین موج سقف‌شکنی میکنه.</span><span class="tg-poll-pct">50%</span></div><div class="tg-poll-bar" style="width:50%"></div></li><li><div class="tg-poll-row"><span class="tg-poll-txt">فعلاً نوسانی؛ و تقاضای ادامه‌داری نخواهد بود.</span><span class="tg-poll-pct">38%</span></div><div class="tg-poll-bar" style="width:38%"></div></li><li><div class="tg-poll-row"><span class="tg-poll-txt">نظری ندارم / دیدن نتایج</span><span class="tg-poll-pct">19%</span></div><div class="tg-poll-bar" style="width:19%"></div></li></ol><div class="tg-poll-voters">👥 16</div></div>
+<div class="tg-poll"><div class="tg-poll-q">شاخص کل ... ؟!</div><div class="tg-poll-kind">Anonymous Poll</div><ol class="tg-poll-opts"><li><div class="tg-poll-row"><span class="tg-poll-txt">در همین موج سقف‌شکنی میکنه.</span><span class="tg-poll-pct">53%</span></div><div class="tg-poll-bar" style="width:53%"></div></li><li><div class="tg-poll-row"><span class="tg-poll-txt">فعلاً نوسانی؛ و تقاضای ادامه‌داری نخواهد بود.</span><span class="tg-poll-pct">35%</span></div><div class="tg-poll-bar" style="width:35%"></div></li><li><div class="tg-poll-row"><span class="tg-poll-txt">نظری ندارم / دیدن نتایج</span><span class="tg-poll-pct">18%</span></div><div class="tg-poll-bar" style="width:18%"></div></li></ol><div class="tg-poll-voters">👥 17</div></div>
 
 **✅** {{ tag(t="شاخص_کل") }} **در آستانه بازپس‌گیری سطح 5 میلیون واحدی!**  
 

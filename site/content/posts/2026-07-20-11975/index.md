@@ -18,7 +18,7 @@ next_body = "#بنو"
 prev_id = 11974
 prev_title = ""
 prev_body = "#شتران"
-views = 248
+views = 249
 ids = [11975]
 
 [[extra.related]]

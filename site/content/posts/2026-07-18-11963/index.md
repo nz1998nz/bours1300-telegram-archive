@@ -18,7 +18,7 @@ next_body = "#وپخش\nدارویی ها عمدتا به چنین سطوحی ر
 prev_id = 11962
 prev_title = ""
 prev_body = "#کماسه هفتگی"
-views = 227
+views = 228
 ids = [11963]
 
 [[extra.related]]

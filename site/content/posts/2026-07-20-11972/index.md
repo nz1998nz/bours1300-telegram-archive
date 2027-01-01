@@ -18,7 +18,7 @@ next_body = "#تاپیکو"
 prev_id = 11971
 prev_title = ""
 prev_body = "#دوایکس وارد محدوده کم ریسک شده"
-views = 226
+views = 227
 ids = [11972]
 
 [[extra.related]]

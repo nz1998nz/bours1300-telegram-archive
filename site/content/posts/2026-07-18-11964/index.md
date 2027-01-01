@@ -18,7 +18,7 @@ next_body = "شفاف سازی در #خاور\nقرارداد 120978 مورخ 11
 prev_id = 11963
 prev_title = ""
 prev_body = "#دی"
-views = 196
+views = 197
 ids = [11964]
 +++
 

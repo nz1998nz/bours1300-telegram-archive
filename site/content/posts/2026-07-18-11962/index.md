@@ -18,7 +18,7 @@ next_body = "#دی"
 prev_id = 11961
 prev_title = ""
 prev_body = "#شپدیس"
-views = 235
+views = 236
 ids = [11962]
 
 [[extra.related]]

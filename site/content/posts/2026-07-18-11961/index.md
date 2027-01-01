@@ -18,7 +18,7 @@ next_body = "#کماسه هفتگی"
 prev_id = 11960
 prev_title = ""
 prev_body = "#نقرین\nمسیر احتمالی"
-views = 249
+views = 250
 ids = [11961]
 
 [[extra.related]]

@@ -18,7 +18,7 @@ next_body = "با این لینک ثبت نام کنید\nبرای تبدیل ر
 prev_id = 11951
 prev_title = ""
 prev_body = "#چکاوه مجدد در محدوده صف شدن ❤️✅"
-views = 85
+views = 86
 forwarded_from = "پلاس VIP بورس ایران"
 ids = [11952]
 

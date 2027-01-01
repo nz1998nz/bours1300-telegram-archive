@@ -18,7 +18,7 @@ next_body = "#چکاوه صف شد ❤️✅"
 prev_id = 11990
 prev_title = ""
 prev_body = "#لازما همون همیشگی ❤️✅"
-views = 94
+views = 95
 forwarded_from = "پلاس VIP بورس ایران"
 ids = [11991]
 
