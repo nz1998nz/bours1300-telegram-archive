@@ -17,7 +17,7 @@ next_body = "true == function() {\n// ─── ۱) قدرت خریداران د
 prev_id = 12100
 prev_title = ""
 prev_body = "true == function() {\ntry {\nif (typeof [ih] === 'undefined' || [ih] === null || [ih].length = 150) return false;\nvar sumRecent = 0, cntRecent = 0;\nfor (var i = 1; i 0) {\nsumRecent += [ih][i].QTotTran5J; cntRecent++;\n}\n}\nvar sumBase = 0, cntBase = 0;\nfor (var i = 21; i 0) {\nsumBase += [ih][i].QTotTran5J; cntBase++;\n}\n}\nif (cntRecent === 0 || cntBase === 0) return false;\nvar volMult = (sumRecent / cntRecent) / (sumBase / cntBase);\nif (volMult high60) high60 = [ih][j].PriceMax;\n}\nif ((pmax) high60) high60 = (pmax);\nif (high60 <= 0) return false;\nvar dropPct = ((high60 - curPrice) / high60) 100;\nif (dropPct < 15) return false;\n(cfield0) = \"رشد:\" + growthPct.toFixed(0);\n(cfield1) = \"% | افت:\" + dropPct.toFixed(0) + \"%\";\n(cfield2) = \"قدرت:\" + buyerPower.toFixed(2);\nreturn true;\n} catch (e) {\nreturn false;\n}\n}()\n// درخواستی سهامی که در سه ماهه کمتر از ۱۵۰ درصد رشد کرده و اصلاح کرده و آماده برگشت"
-views = 562
+views = 565
 ids = [12101, 12102, 12103]
 +++
 

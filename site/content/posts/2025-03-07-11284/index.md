@@ -18,7 +18,7 @@ next_body = "#فولاد 👌\nخودرو فعلا فرضیه"
 prev_id = 11283
 prev_title = ""
 prev_body = "#کفرآور\nبررسی کنید"
-views = 195
+views = 196
 forwarded_from = "Arman"
 ids = [11284]
 

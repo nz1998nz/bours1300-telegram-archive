@@ -18,7 +18,7 @@ next_body = "#کفرآور\nبررسی کنید"
 prev_id = 11281
 prev_title = ""
 prev_body = "#نتوس\nواکنش دقیق به مقاومت ترسیمی"
-views = 266
+views = 267
 forwarded_from = "Arman"
 ids = [11282]
 

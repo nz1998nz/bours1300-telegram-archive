@@ -10,10 +10,13 @@ days = ["2026-12-29"]
 id = 12110
 day = "2026-12-29"
 tg_url = "https://t.me/Bours1300/12110"
+next_id = 12112
+next_title = ""
+next_body = ""
 prev_id = 12109
 prev_title = ""
 prev_body = "true == function() {\ntry {\nif (![ih] || [ih].length high5) high5 = h;\n}\nif (high5 = (tmax)) return false;\nif ((tval) < 10000000000) return false;\nreturn true;\n} catch (e) {\nreturn false;\n}\n}()\n//درخواستی شکست مقاومت با حجم مشکوک و قدرت خریدار\nمناسب شکار موج صعودی\nBreakout\nشرایط:\n- قیمت پایانی بالاتر از سقف ۵ روز گذشته باشد.\n- حجم معاملات حداقل ۲ برابر میانگین ۱۰ روز گذشته باشد.\n- قیمت پایانی مثبت باشد.\n- قدرت خریدار حقیقی بیشتر از فروشنده باشد.\n- قیمت در محدوده صف خرید قفل نشده باشد.\n- ارزش معاملات بالا باشد."
-views = 104
+views = 125
 ids = [12110, 12111]
 +++
 

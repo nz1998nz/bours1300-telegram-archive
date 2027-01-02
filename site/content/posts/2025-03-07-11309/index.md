@@ -18,7 +18,7 @@ next_body = "#اهرم"
 prev_id = 11307
 prev_title = ""
 prev_body = "#فخوز\nکف کانال یا حمایت سبز رنگ ؟"
-views = 332
+views = 333
 forwarded_from = "Arman"
 ids = [11309]
 +++

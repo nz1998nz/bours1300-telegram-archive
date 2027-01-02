@@ -18,7 +18,7 @@ next_body = "#بیدار"
 prev_id = 11304
 prev_title = ""
 prev_body = "#ولصنم\n🟢ورود پول هوشمند\n🟠 حجم خرید حقیقی بیشتر از میانگین 3 ماه گذشته"
-views = 290
+views = 291
 forwarded_from = "Arman"
 ids = [11307, 11308]
 
